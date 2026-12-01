@@ -10,15 +10,15 @@
     "attempted_urls": [
       "https://platform.openai.com/docs/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://developers.openai.com/api/docs/pricing",
-    "content_hash": "bfb291ed0a2992b362d10f7896f5faacc278bb872df08855c17c4c851ae77100",
+    "content_hash": "489910d94d870c0b9bf8d9a53abcd31d022088f5f7372f477ced6011a3a01d49",
     "changed": true,
-    "text_chars": 653827,
+    "text_chars": 648000,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "anthropic_pricing",
@@ -31,15 +31,15 @@
     "attempted_urls": [
       "https://platform.claude.com/docs/en/about-claude/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "content_hash": "158576d9dbc26bd840b3b8e8297051c84beb7249b42ec14a9c9c4621a48af6bc",
+    "content_hash": "7faad93358988e09130fb063e86f750e02ff2ed73fe03046f97b40904a8e7b49",
     "changed": true,
-    "text_chars": 796433,
+    "text_chars": 801669,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "google_pricing",
@@ -52,15 +52,15 @@
     "attempted_urls": [
       "https://ai.google.dev/gemini-api/docs/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://aistudio.google.com/docs/pricing",
-    "content_hash": "a084aa2aecf81f00ed7a0a1fdcca468ab474818e6e6f5e060a38829b0334e730",
+    "content_hash": "29b8ec8264f0c751fc44cb1f87736f0a2d684b391be5653ef65a045bb8f5fc95",
     "changed": true,
-    "text_chars": 157007,
+    "text_chars": 157553,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "xai_pricing",
@@ -68,19 +68,19 @@
     "kind": "official_pricing",
     "name": "xAI API Pricing",
     "url": "https://x.ai/pricing",
-    "checked_url": "https://x.ai/pricing",
+    "checked_url": null,
     "fallback_used": false,
     "attempted_urls": [
       "https://x.ai/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
-    "status": "ok",
+    "checked_at": "2026-12-02T00:56:46+08:00",
+    "status": "stale_fallback",
     "http_status": 200,
     "final_url": "https://x.ai/pricing",
     "content_hash": "00df0e7326888f73e82a8c82f0ef5f8af76cdbdefcd13f59e8bcc0b828136a61",
-    "changed": true,
+    "changed": null,
     "text_chars": 344946,
-    "error": null,
+    "error": "https://x.ai/pricing: HTTPError: HTTP Error 308: Permanent Redirect",
     "last_successful_check": "2026-11-30T17:21:43+08:00"
   },
   {
@@ -94,15 +94,15 @@
     "attempted_urls": [
       "https://docs.mistral.ai/inference/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://docs.mistral.ai/inference/pricing",
-    "content_hash": "29816a836bc787e65e24d5c61fe1e8a1f3792a300f9a956777757de39d6c050b",
-    "changed": false,
-    "text_chars": 469211,
+    "content_hash": "531202b9242921e735b802f0d5a669229d7a6454fb9a2716e84d32f227c5e7d0",
+    "changed": true,
+    "text_chars": 464578,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "cohere_pricing",
@@ -115,15 +115,15 @@
     "attempted_urls": [
       "https://docs.cohere.com/v2/docs/command-r-plus"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://docs.cohere.com/v2/docs/command-r-plus",
-    "content_hash": "a7e683298e48b0ea4156a438853f1b3413b5bb283cb27caf71ad78dfe2a32c42",
-    "changed": false,
-    "text_chars": 203111,
+    "content_hash": "c9e102d3c48fee095860dfb47e083a94f96f7f9f58bd1bee488d7a2e15cef93e",
+    "changed": true,
+    "text_chars": 203141,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "amazon_bedrock_pricing",
@@ -136,15 +136,15 @@
     "attempted_urls": [
       "https://aws.amazon.com/bedrock/pricing/"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:46+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://aws.amazon.com/cn/bedrock/pricing/",
-    "content_hash": "439e63f9cc4c242fa5702fe711a076ff8a4c8282e986f990394fb94fa37ee6c5",
+    "content_hash": "ac8f291a21e6bbb6a24d449944b38ab1938c1505c19795d81c5bfa76d04e35a4",
     "changed": true,
     "text_chars": 846998,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:46+08:00"
   },
   {
     "source_id": "deepseek_pricing",
@@ -157,7 +157,7 @@
     "attempted_urls": [
       "https://api-docs.deepseek.com/quick_start/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:44+08:00",
+    "checked_at": "2026-12-02T00:56:47+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://api-docs.deepseek.com/quick_start/pricing/",
@@ -165,7 +165,7 @@
     "changed": false,
     "text_chars": 29430,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:44+08:00"
+    "last_successful_check": "2026-12-02T00:56:47+08:00"
   },
   {
     "source_id": "alibaba_pricing",
@@ -178,15 +178,15 @@
     "attempted_urls": [
       "https://help.aliyun.com/zh/model-studio/model-pricing"
     ],
-    "checked_at": "2026-11-30T17:21:46+08:00",
+    "checked_at": "2026-12-02T00:56:48+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
-    "content_hash": "738b07d12b15b7e1f06bff2e72bb79a58b7c183d0ad7e59bcff9c5476af8eea7",
+    "content_hash": "64951c9170c73329b6fc348504987f55ce5965d070b2c9a056fe00992b906fb8",
     "changed": true,
-    "text_chars": 1455324,
+    "text_chars": 1455532,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:46+08:00"
+    "last_successful_check": "2026-12-02T00:56:48+08:00"
   },
   {
     "source_id": "doubao_pricing",
@@ -199,15 +199,15 @@
     "attempted_urls": [
       "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
     ],
-    "checked_at": "2026-11-30T17:21:47+08:00",
+    "checked_at": "2026-12-02T00:56:49+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
-    "content_hash": "7f3a465b4336e0cd66f56f4895f2851a0a8626309b52303c017957a4bc7a177b",
+    "content_hash": "17ed87c5db3b4f6ef5cf542a274de9edfbe23ca1f9a992ca5aee6d624620f624",
     "changed": true,
-    "text_chars": 1650934,
+    "text_chars": 1652849,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:47+08:00"
+    "last_successful_check": "2026-12-02T00:56:49+08:00"
   },
   {
     "source_id": "baidu_pricing",
@@ -220,15 +220,15 @@
     "attempted_urls": [
       "https://cloud.baidu.com/product/wenxinworkshop.html"
     ],
-    "checked_at": "2026-11-30T17:21:47+08:00",
+    "checked_at": "2026-12-02T00:56:51+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://cloud.baidu.com/product/qianfan.html",
-    "content_hash": "ad829a4ec468016e6bf4676d08b297c5af8af1eb57e87d05317df3f170554150",
+    "content_hash": "e12861e5e147fd10592876602c33ec20ef39078737c3e40de6c7752aea3d8425",
     "changed": true,
-    "text_chars": 142454,
+    "text_chars": 141042,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:47+08:00"
+    "last_successful_check": "2026-12-02T00:56:51+08:00"
   },
   {
     "source_id": "tencent_pricing",
@@ -241,15 +241,15 @@
     "attempted_urls": [
       "https://cloud.tencent.com/product/hunyuan"
     ],
-    "checked_at": "2026-11-30T17:21:43+08:00",
+    "checked_at": "2026-12-02T00:56:47+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://cloud.tencent.com/product/hunyuan",
-    "content_hash": "b55a1da57934964e0fe9855336a9b71c2b6ea5ece17e2a90f589a7dd1902682c",
+    "content_hash": "965b1930e50f79170ce0a7aebd5ec1e2e2c1df0f99606c641bcd64a4006f3294",
     "changed": true,
-    "text_chars": 25028,
+    "text_chars": 24589,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:43+08:00"
+    "last_successful_check": "2026-12-02T00:56:47+08:00"
   },
   {
     "source_id": "zhipu_pricing",
@@ -262,15 +262,15 @@
     "attempted_urls": [
       "https://bigmodel.cn/pricing"
     ],
-    "checked_at": "2026-11-30T17:21:44+08:00",
+    "checked_at": "2026-12-02T00:56:47+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://bigmodel.cn/pricing",
-    "content_hash": "6dccbd3bb38f3d1e9a44ae868c851f794fc45d1358e2e85aa0f22141dcc7593d",
+    "content_hash": "f47605d0a2e16655d40bcb813e5f2257ce66c021a80227750def70202b12d993",
     "changed": true,
     "text_chars": 5134,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:44+08:00"
+    "last_successful_check": "2026-12-02T00:56:47+08:00"
   },
   {
     "source_id": "moonshot_pricing",
@@ -283,31 +283,15 @@
     "attempted_urls": [
       "https://platform.kimi.com/docs/pricing/chat"
     ],
-    "checked_at": "2026-11-30T17:21:45+08:00",
+    "checked_at": "2026-12-02T00:56:48+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://platform.kimi.com/docs/pricing/chat",
-    "content_hash": "02bf0f828ea33fa074cb41c92047fbc9fbcce0312ef392c2362f5222485c4909",
+    "content_hash": "58a252846f042dd4d0e523ff6a10bb3f01c771c7c9f07d2a7a46901dc3fdc8f3",
     "changed": true,
-    "text_chars": 138074,
+    "text_chars": 137671,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:45+08:00"
-  },
-  {
-    "source_id": "lambda_cloud_pricing",
-    "provider": "Lambda Cloud",
-    "kind": "gpu_rental",
-    "name": "Lambda Cloud On-Demand GPU Pricing",
-    "url": "https://lambda.ai/instances",
-    "checked_at": "2026-11-30T17:21:48+08:00",
-    "status": "ok",
-    "http_status": 200,
-    "final_url": "https://lambda.com/instances",
-    "content_hash": "dff7feb31ec79836a482cbc4ede6012af4b07ebc043d32be4ab3e22d75fedf22",
-    "changed": null,
-    "text_chars": 102516,
-    "error": null,
-    "last_successful_check": "2026-11-30T17:21:48+08:00"
+    "last_successful_check": "2026-12-02T00:56:48+08:00"
   },
   {
     "source_id": "vast_ai",
@@ -315,15 +299,15 @@
     "kind": "gpu_rental",
     "name": "Vast.ai GPU Pricing",
     "url": "https://vast.ai/",
-    "checked_at": "2026-11-30T17:21:48+08:00",
+    "checked_at": "2026-12-02T00:56:52+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://vast.ai/",
-    "content_hash": "4e981ccfbc32c1dd4ab8fdcbdfc152d6d3ea9e980bc214ad1e63aacac874b54f",
+    "content_hash": "ef79fd777684e3895f659d039881d1a6035fe6cfc31c132b897d036d49c3a2d6",
     "changed": null,
-    "text_chars": 102837,
+    "text_chars": 101560,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:48+08:00"
+    "last_successful_check": "2026-12-02T00:56:52+08:00"
   },
   {
     "source_id": "runpod_pricing",
@@ -331,15 +315,31 @@
     "kind": "gpu_rental",
     "name": "RunPod GPU Pricing",
     "url": "https://www.runpod.io/pricing",
-    "checked_at": "2026-11-30T17:21:48+08:00",
+    "checked_at": "2026-12-02T00:56:52+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://www.runpod.io/pricing",
-    "content_hash": "b4c7f551db4d66aa810cb61fea9fff254dc24788ea0c2c0a2601d96fff638717",
+    "content_hash": "fefcaf40a7c68a603ea2f10f18f411fcbc3025a9619416a6682b6ff8385dd88e",
     "changed": null,
-    "text_chars": 342065,
+    "text_chars": 343060,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:48+08:00"
+    "last_successful_check": "2026-12-02T00:56:52+08:00"
+  },
+  {
+    "source_id": "lambda_cloud_pricing",
+    "provider": "Lambda Cloud",
+    "kind": "gpu_rental",
+    "name": "Lambda Cloud On-Demand GPU Pricing",
+    "url": "https://lambda.ai/instances",
+    "checked_at": "2026-12-02T00:56:52+08:00",
+    "status": "ok",
+    "http_status": 200,
+    "final_url": "https://lambda.com/instances",
+    "content_hash": "dff7feb31ec79836a482cbc4ede6012af4b07ebc043d32be4ab3e22d75fedf22",
+    "changed": null,
+    "text_chars": 102516,
+    "error": null,
+    "last_successful_check": "2026-12-02T00:56:52+08:00"
   },
   {
     "source_id": "aliyun_gpu",
@@ -347,14 +347,14 @@
     "kind": "gpu_rental_cloud",
     "name": "阿里云GPU定价",
     "url": "https://help.aliyun.com/en/cs/product-overview/product-billing-rules",
-    "checked_at": "2026-11-30T17:21:50+08:00",
+    "checked_at": "2026-12-02T00:56:54+08:00",
     "status": "ok",
     "http_status": 200,
     "final_url": "https://help.aliyun.com/en/cs/product-overview/product-billing-rules",
-    "content_hash": "dde44643db60976dbbecd05a15c66b7c5b58d8ee4fdd12cbe2dfc4b49be5d4ae",
+    "content_hash": "8e6ca5b056c301269016dc8739fbdde816879297ebba40dd24a0ec5aa64b63c4",
     "changed": null,
     "text_chars": 120814,
     "error": null,
-    "last_successful_check": "2026-11-30T17:21:50+08:00"
+    "last_successful_check": "2026-12-02T00:56:54+08:00"
   }
 ]
