@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:56:52+08:00",
+  "generated_at": "2026-12-03T06:18:54+08:00",
   "source": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
   "method": "daily interval reconstruction from an append-only price-change log",
   "records": [
@@ -1428,6 +1428,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::openai::gpt6_astra::market_route",
+      "value": 24.0,
+      "blended_cost_usd": 24.0,
+      "input_per_m": 10.0,
+      "output_per_m": 50.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "openai/gpt-6-astra",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-30",
       "metric_id": "token_blended_cost::openai::gpt61_sol::market_route",
       "value": 4.8,
@@ -2437,6 +2453,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::openai::gpt61_sol::market_route",
+      "value": 4.8,
+      "blended_cost_usd": 4.8,
+      "input_per_m": 2.0,
+      "output_per_m": 10.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "openai/gpt-6.1-sol",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::openai::gpt61_sol::market_route",
       "value": 4.8,
       "blended_cost_usd": 4.8,
@@ -3588,6 +3620,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::openai::gpt6_luna::market_route",
+      "value": 0.24,
+      "blended_cost_usd": 0.24,
+      "input_per_m": 0.1,
+      "output_per_m": 0.5,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "openai/gpt-6-luna",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-23",
       "metric_id": "token_blended_cost::anthropic::claude_opus55::market_route",
       "value": 9.6,
@@ -4724,6 +4772,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::anthropic::claude_opus55::market_route",
+      "value": 9.6,
+      "blended_cost_usd": 9.6,
+      "input_per_m": 4.0,
+      "output_per_m": 20.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "anthropic/claude-opus-5.5",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-29",
       "metric_id": "token_blended_cost::anthropic::claude_sonnet55::market_route",
       "value": 4.8,
@@ -5749,6 +5813,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::anthropic::claude_sonnet55::market_route",
+      "value": 4.8,
+      "blended_cost_usd": 4.8,
+      "input_per_m": 2.0,
+      "output_per_m": 10.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "anthropic/claude-sonnet-5.5",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::anthropic::claude_sonnet55::market_route",
       "value": 4.8,
       "blended_cost_usd": 4.8,
@@ -7220,6 +7300,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::google::gemini38_flash::market_route",
+      "value": 1.98,
+      "blended_cost_usd": 1.98,
+      "input_per_m": 0.825,
+      "output_per_m": 4.125,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "google/gemini-3.8-flash",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-22",
       "metric_id": "token_blended_cost::xai::grok47::market_route",
       "value": 2.72,
@@ -8357,6 +8453,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::xai::grok47::market_route",
+      "value": 3.4,
+      "blended_cost_usd": 3.4,
+      "input_per_m": 2.0,
+      "output_per_m": 6.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "x-ai/grok-4.7",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::xai::grok47::market_route",
       "value": 3.4,
       "blended_cost_usd": 3.4,
@@ -10134,12 +10246,12 @@
     {
       "date": "2026-12-01",
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
-      "value": 1.814935,
-      "blended_cost_usd": 1.814935,
-      "input_per_m": 0.0999,
-      "output_per_m": 5.0,
+      "value": 1.57715,
+      "blended_cost_usd": 1.57715,
+      "input_per_m": 0.111,
+      "output_per_m": 4.3,
       "currency": "USD",
-      "event_type": "archived_price_interval",
+      "event_type": "archived_price_change",
       "provider_model_id": "deepseek/deepseek-v4-pro-0813",
       "source_name": "OpenRouter daily price-change archive",
       "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
@@ -10153,6 +10265,22 @@
       "value": 1.57715,
       "blended_cost_usd": 1.57715,
       "input_per_m": 0.111,
+      "output_per_m": 4.3,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "deepseek/deepseek-v4-pro-0813",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
+      "value": 1.68375,
+      "blended_cost_usd": 1.68375,
+      "input_per_m": 0.275,
       "output_per_m": 4.3,
       "currency": "USD",
       "event_type": "archived_price_interval",
@@ -11508,6 +11636,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::market_route",
+      "value": 0.20115,
+      "blended_cost_usd": 0.20115,
+      "input_per_m": 0.051,
+      "output_per_m": 0.48,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "deepseek/deepseek-v4.1-flash",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-24",
       "metric_id": "token_blended_cost::alibaba::qwen38_max_prime::market_route",
       "value": 6.8,
@@ -12628,6 +12772,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::alibaba::qwen38_max_prime::market_route",
+      "value": 6.8,
+      "blended_cost_usd": 6.8,
+      "input_per_m": 4.0,
+      "output_per_m": 12.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "qwen/qwen3.8-max-prime",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-24",
       "metric_id": "token_blended_cost::zhipu::glm53_prime::market_route",
       "value": 4.9,
@@ -13733,6 +13893,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::zhipu::glm53_prime::market_route",
+      "value": 2.94,
+      "blended_cost_usd": 2.94,
+      "input_per_m": 1.68,
+      "output_per_m": 5.28,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "z-ai/glm-5.3-prime",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::zhipu::glm53_prime::market_route",
       "value": 2.94,
       "blended_cost_usd": 2.94,
@@ -15796,6 +15972,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::moonshot::kimi_k3::market_route",
+      "value": 5.7248,
+      "blended_cost_usd": 5.7248,
+      "input_per_m": 0.192,
+      "output_per_m": 16.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "moonshotai/kimi-k3",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-06",
       "metric_id": "token_blended_cost::openai::gpt4o::market_route",
       "value": 5.125,
@@ -17204,6 +17396,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::openai::gpt4o::market_route",
+      "value": 5.125,
+      "blended_cost_usd": 5.125,
+      "input_per_m": 2.5,
+      "output_per_m": 10.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "openai/gpt-4o",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-06",
       "metric_id": "token_blended_cost::openai::gpt4o_mini::market_route",
       "value": 0.3075,
@@ -18612,6 +18820,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::openai::gpt4o_mini::market_route",
+      "value": 0.3075,
+      "blended_cost_usd": 0.3075,
+      "input_per_m": 0.15,
+      "output_per_m": 0.6,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "openai/gpt-4o-mini",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-06",
       "metric_id": "token_blended_cost::anthropic::claude_opus4::market_route",
       "value": 12.0,
@@ -20020,6 +20244,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::anthropic::claude_opus4::market_route",
+      "value": 12.0,
+      "blended_cost_usd": 12.0,
+      "input_per_m": 5.0,
+      "output_per_m": 25.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "anthropic/claude-opus-4.8",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-10-10",
       "metric_id": "token_blended_cost::anthropic::claude_sonnet4::market_route",
       "value": 7.2,
@@ -20869,6 +21109,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::anthropic::claude_sonnet4::market_route",
+      "value": 7.2,
+      "blended_cost_usd": 7.2,
+      "input_per_m": 3.0,
+      "output_per_m": 15.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "anthropic/claude-sonnet-4.6",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::anthropic::claude_sonnet4::market_route",
       "value": 7.2,
       "blended_cost_usd": 7.2,
@@ -22021,6 +22277,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::xai::grok4::market_route",
+      "value": 3.4,
+      "blended_cost_usd": 3.4,
+      "input_per_m": 2.0,
+      "output_per_m": 6.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "x-ai/grok-4.7",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::xai::grok4::market_route",
       "value": 3.4,
       "blended_cost_usd": 3.4,
@@ -24084,6 +24356,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::meta::llama4::market_route",
+      "value": 0.5775,
+      "blended_cost_usd": 0.5775,
+      "input_per_m": 0.35,
+      "output_per_m": 1.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "meta-llama/llama-4-maverick",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-25",
       "metric_id": "token_blended_cost::mistral::mistral_large::market_route",
       "value": 0.85,
@@ -25173,6 +25461,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::mistral::mistral_large::market_route",
+      "value": 0.85,
+      "blended_cost_usd": 0.85,
+      "input_per_m": 0.5,
+      "output_per_m": 1.5,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "mistralai/mistral-large-2512",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::mistral::mistral_large::market_route",
       "value": 0.85,
       "blended_cost_usd": 0.85,
@@ -26404,6 +26708,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::cohere::command_r_plus::market_route",
+      "value": 5.125,
+      "blended_cost_usd": 5.125,
+      "input_per_m": 2.5,
+      "output_per_m": 10.0,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "cohere/command-r-plus-08-2024",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-09-18",
       "metric_id": "token_blended_cost::amazon::amazon_nova_pro::market_route",
       "value": 1.64,
@@ -27605,6 +27925,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::amazon::amazon_nova_pro::market_route",
+      "value": 1.64,
+      "blended_cost_usd": 1.64,
+      "input_per_m": 0.8,
+      "output_per_m": 3.2,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "amazon/nova-pro-v1",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::amazon::amazon_nova_pro::market_route",
       "value": 1.64,
       "blended_cost_usd": 1.64,
@@ -29668,6 +30004,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::deepseek::deepseek_v3::market_route",
+      "value": 0.495,
+      "blended_cost_usd": 0.495,
+      "input_per_m": 0.25,
+      "output_per_m": 0.95,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "deepseek/deepseek-chat-v3.1",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-07-28",
       "metric_id": "token_blended_cost::deepseek::deepseek_r1::market_route",
       "value": 1.0775,
@@ -31716,6 +32068,22 @@
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     },
     {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::deepseek::deepseek_r1::market_route",
+      "value": 1.0775,
+      "blended_cost_usd": 1.0775,
+      "input_per_m": 0.5,
+      "output_per_m": 2.15,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "deepseek/deepseek-r1-0528",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
       "date": "2026-07-28",
       "metric_id": "token_blended_cost::zhipu::glm4::market_route",
       "value": 0.8725,
@@ -33749,6 +34117,22 @@
     },
     {
       "date": "2026-12-02",
+      "metric_id": "token_blended_cost::zhipu::glm4::market_route",
+      "value": 0.8725,
+      "blended_cost_usd": 0.8725,
+      "input_per_m": 0.4,
+      "output_per_m": 1.75,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "z-ai/glm-4.7",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
       "metric_id": "token_blended_cost::zhipu::glm4::market_route",
       "value": 0.8725,
       "blended_cost_usd": 0.8725,
@@ -35810,6 +36194,22 @@
       "source_tier": 3,
       "evidence_status": "public_price_archive",
       "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+    },
+    {
+      "date": "2026-12-03",
+      "metric_id": "token_blended_cost::moonshot::kimi_k2::market_route",
+      "value": 1.616,
+      "blended_cost_usd": 1.616,
+      "input_per_m": 0.65,
+      "output_per_m": 3.41,
+      "currency": "USD",
+      "event_type": "archived_price_interval",
+      "provider_model_id": "moonshotai/kimi-k2.6",
+      "source_name": "OpenRouter daily price-change archive",
+      "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+      "source_tier": 3,
+      "evidence_status": "public_price_archive",
+      "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
     }
   ],
   "coverage": [
@@ -35817,200 +36217,200 @@
       "metric_id": "token_blended_cost::openai::gpt6_astra::market_route",
       "provider_model_id": "openai/gpt-6-astra",
       "first_date": "2026-09-05",
-      "last_date": "2026-12-02",
-      "days": 89,
+      "last_date": "2026-12-03",
+      "days": 90,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::openai::gpt61_sol::market_route",
       "provider_model_id": "openai/gpt-6.1-sol",
       "first_date": "2026-09-30",
-      "last_date": "2026-12-02",
-      "days": 64,
+      "last_date": "2026-12-03",
+      "days": 65,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::openai::gpt6_luna::market_route",
       "provider_model_id": "openai/gpt-6-luna",
       "first_date": "2026-09-23",
-      "last_date": "2026-12-02",
-      "days": 71,
+      "last_date": "2026-12-03",
+      "days": 72,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::anthropic::claude_opus55::market_route",
       "provider_model_id": "anthropic/claude-opus-5.5",
       "first_date": "2026-09-23",
-      "last_date": "2026-12-02",
-      "days": 71,
+      "last_date": "2026-12-03",
+      "days": 72,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::anthropic::claude_sonnet55::market_route",
       "provider_model_id": "anthropic/claude-sonnet-5.5",
       "first_date": "2026-09-29",
-      "last_date": "2026-12-02",
-      "days": 65,
+      "last_date": "2026-12-03",
+      "days": 66,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::google::gemini38_flash::market_route",
       "provider_model_id": "google/gemini-3.8-flash",
       "first_date": "2026-09-03",
-      "last_date": "2026-12-02",
-      "days": 91,
+      "last_date": "2026-12-03",
+      "days": 92,
       "archive_events": 4
     },
     {
       "metric_id": "token_blended_cost::xai::grok47::market_route",
       "provider_model_id": "x-ai/grok-4.7",
       "first_date": "2026-09-22",
-      "last_date": "2026-12-02",
-      "days": 72,
+      "last_date": "2026-12-03",
+      "days": 73,
       "archive_events": 4
     },
     {
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
       "provider_model_id": "deepseek/deepseek-v4-pro-0813",
       "first_date": "2026-08-13",
-      "last_date": "2026-12-02",
-      "days": 112,
-      "archive_events": 133
+      "last_date": "2026-12-03",
+      "days": 113,
+      "archive_events": 136
     },
     {
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::market_route",
       "provider_model_id": "deepseek/deepseek-v4.1-flash",
       "first_date": "2026-09-10",
-      "last_date": "2026-12-02",
-      "days": 84,
+      "last_date": "2026-12-03",
+      "days": 85,
       "archive_events": 136
     },
     {
       "metric_id": "token_blended_cost::alibaba::qwen38_max_prime::market_route",
       "provider_model_id": "qwen/qwen3.8-max-prime",
       "first_date": "2026-09-24",
-      "last_date": "2026-12-02",
-      "days": 70,
+      "last_date": "2026-12-03",
+      "days": 71,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::zhipu::glm53_prime::market_route",
       "provider_model_id": "z-ai/glm-5.3-prime",
       "first_date": "2026-09-24",
-      "last_date": "2026-12-02",
-      "days": 70,
+      "last_date": "2026-12-03",
+      "days": 71,
       "archive_events": 4
     },
     {
       "metric_id": "token_blended_cost::moonshot::kimi_k3::market_route",
       "provider_model_id": "moonshotai/kimi-k3",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 81
     },
     {
       "metric_id": "token_blended_cost::openai::gpt4o::market_route",
       "provider_model_id": "openai/gpt-4o",
       "first_date": "2026-09-06",
-      "last_date": "2026-12-02",
-      "days": 88,
+      "last_date": "2026-12-03",
+      "days": 89,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::openai::gpt4o_mini::market_route",
       "provider_model_id": "openai/gpt-4o-mini",
       "first_date": "2026-09-06",
-      "last_date": "2026-12-02",
-      "days": 88,
+      "last_date": "2026-12-03",
+      "days": 89,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::anthropic::claude_opus4::market_route",
       "provider_model_id": "anthropic/claude-opus-4.8",
       "first_date": "2026-09-06",
-      "last_date": "2026-12-02",
-      "days": 88,
+      "last_date": "2026-12-03",
+      "days": 89,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::anthropic::claude_sonnet4::market_route",
       "provider_model_id": "anthropic/claude-sonnet-4.6",
       "first_date": "2026-10-10",
-      "last_date": "2026-12-02",
-      "days": 54,
+      "last_date": "2026-12-03",
+      "days": 55,
       "archive_events": 1
     },
     {
       "metric_id": "token_blended_cost::xai::grok4::market_route",
       "provider_model_id": "x-ai/grok-4.7",
       "first_date": "2026-09-22",
-      "last_date": "2026-12-02",
-      "days": 72,
+      "last_date": "2026-12-03",
+      "days": 73,
       "archive_events": 4
     },
     {
       "metric_id": "token_blended_cost::meta::llama4::market_route",
       "provider_model_id": "meta-llama/llama-4-maverick",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 13
     },
     {
       "metric_id": "token_blended_cost::mistral::mistral_large::market_route",
       "provider_model_id": "mistralai/mistral-large-2512",
       "first_date": "2026-09-25",
-      "last_date": "2026-12-02",
-      "days": 69,
+      "last_date": "2026-12-03",
+      "days": 70,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::cohere::command_r_plus::market_route",
       "provider_model_id": "cohere/command-r-plus-08-2024",
       "first_date": "2026-09-18",
-      "last_date": "2026-12-02",
-      "days": 76,
+      "last_date": "2026-12-03",
+      "days": 77,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::amazon::amazon_nova_pro::market_route",
       "provider_model_id": "amazon/nova-pro-v1",
       "first_date": "2026-09-18",
-      "last_date": "2026-12-02",
-      "days": 76,
+      "last_date": "2026-12-03",
+      "days": 77,
       "archive_events": 2
     },
     {
       "metric_id": "token_blended_cost::deepseek::deepseek_v3::market_route",
       "provider_model_id": "deepseek/deepseek-chat-v3.1",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 12
     },
     {
       "metric_id": "token_blended_cost::deepseek::deepseek_r1::market_route",
       "provider_model_id": "deepseek/deepseek-r1-0528",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 5
     },
     {
       "metric_id": "token_blended_cost::zhipu::glm4::market_route",
       "provider_model_id": "z-ai/glm-4.7",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 18
     },
     {
       "metric_id": "token_blended_cost::moonshot::kimi_k2::market_route",
       "provider_model_id": "moonshotai/kimi-k2.6",
       "first_date": "2026-07-28",
-      "last_date": "2026-12-02",
-      "days": 128,
+      "last_date": "2026-12-03",
+      "days": 129,
       "archive_events": 31
     }
   ]
