@@ -1,5 +1,226 @@
 [
   {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5",
+    "publisher": "TechCrunch",
+    "published_at": "2026-12-05T08:14:47+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "c9d2448c2ea1e327d27e39c0254d99c8d3dcd554ac2aed8dbc80678240dd8775"
+  },
+  {
+    "title": "Watch US Stocks Tumble as OpenAI Tells Staff to Target Revenue - Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSnlKbjNqU1F1Q3EzZkpneV84eTcwaTZoQlpKclAtZjVoaHNmRnhTSC14SVJ5dmZhVmlReFJEVVJwYU1zc1VwYVN5cWRVb1Y1YmdZWDhiZER5WUtiYndZSnFlcjBnSGVKRnVZYzMxSXBGWFJyMlBhbk16d3kwVU5pYmZLck1laDJteDhqN0RqM1NxaVluVXBOcQ?oc=5",
+    "publisher": "Bloomberg.com",
+    "published_at": "2026-12-05T07:51:13+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "6ad4e0eb7fc3be5255dbe20ee9b626eecd3fbaaa8cd445df62dd6cd5db23b5bc"
+  },
+  {
+    "title": "OpenAI’s Revenue Stall Sinks the AI Trade, Wiping Out the S&P 500’s Weekly Gain - RealMoney Pro",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjMzcjNEcHEyS2FXUEVGR2JsTzFqSlpTLXNUbzdjSDNIOV9IQWZPUENLSUxtMC03Y200Ylg2RVNQSXllX1ZHOFlLMW9jVkFzamhKRllyLXpwMVhiX09vU3pfTXdERzNueHFfM2VJb0NYMzA1UDJreHB0TWtoeVhTN0pPaGhTeDRKQ3dIczgxRWlCV0k3YUEzYWM2ZnFLZi02d0tmNUlzOXlLYkRaLWdDTVQzaGhSd21MQ1Fv?oc=5",
+    "publisher": "RealMoney Pro",
+    "published_at": "2026-12-05T06:57:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "4cc716d870a988000c3de73efd42b75ef0e6762b011dac638d9cfb7349987538"
+  },
+  {
+    "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ3h5NXVmWUlDVW9qeHRTMndkYjBQa01tMTFMS0RJSHU1N0gtN010X1ItZnJZcmoweTJDLU5HRlpnTUdJTGpNT2QxRDB1ckJ2VzJPSG9kM280NXByY3FxRTUwWDhfNFU5VUFJeUJzc2R5aHN0emhEVGRnQktzVEljVExKSFN6bHcyRXRENUY1UDY5TVpFaDBUUEJ1VmhpS1pWQ0lZVjI5djEyMmc0ZkRZaVZCa05wQ1ZNVnlEUktHVnpmTTRTLWh2M1BiN3g1ZWgzaXctNDY3NUo1MFRnRE9TNUFfdGJsVlUz?oc=5",
+    "publisher": "The Motley Fool",
+    "published_at": "2026-12-05T05:57:19+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "d63113708223b1a5ae1ee003e681400d7c0bf48889f4305b65ed69643bfa310d"
+  },
+  {
+    "title": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth - Futurism",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZTg0OXJ4cDRUdmxzM0JOQkYzZVlOWXZWTFNEUW9YaE9qOEVPcGpGMS1DTWdzRjk3dFZpbXpnU2lKRXBQZW9LbXdWV2dzUXl5Y2ZqWDl5TDFUVVl3ZWdXTC02aktlc1VISmtPYlRzbm5VUm9FVVgtbFI5RENRbXBOQ1d3?oc=5",
+    "publisher": "Futurism",
+    "published_at": "2026-12-05T04:49:32+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "2b3ba7fed271fa47492c9267672e435ce0ad1a5d87bfbf1cd4c7a498fb29505d"
+  },
+  {
+    "title": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdElsbm1Ea09PTVBfbjg1cTdXbTEzQW9BU09BWmZkaFljbHpqRVlGbkg1SThkQjRwcnhEYVctMmJtaXBxVUhVX1M2NVhKVFByRko5ME1hcGM0Q21GajRtVC04OExYZWxxZTZ3WU5fM3l0ZW9RSkVoNV9IX0MxdS0zc28xLV9BcHVMQnJ4aHQ0c3l0YW9QSVN4aEVrMWZKUmNIVWswZTVPSjJKbmRDLVZQZnZKb21lV2M?oc=5",
+    "publisher": "Nasdaq",
+    "published_at": "2026-12-05T02:20:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "bd0214f3e67b1c0a363389297d089ae9b5498f4d6b8fa35a4b091081419afec6"
+  },
+  {
+    "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+    "publisher": "Investor's Business Daily",
+    "published_at": "2026-12-04T23:19:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "0159b1e1d796093a1b582cc167ccf97ef1611309dd6b8773a676a174f8efb97c"
+  },
+  {
+    "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
+    "publisher": "Yahoo Finance",
+    "published_at": "2026-12-04T22:31:28+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "76e3317d5493d636e23ddea84e293d813e90186fa34ca0b6a95b1fa720480bf2"
+  },
+  {
+    "title": "Tighter US Chip Export Controls and Midterm Election - GlobeNewswire",
+    "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPblJ0TzROSXRqTmJxVE5LZm0xSzZDUzdBdU5DU1hCNGQydzBnNmxSclgwX3lhVlk5YUtCREtpRnotNldQd3NESXowZXNoRzJpRmZwMl9tMElSVGVwRHR3UXhfaERHc2daeEw5UEN4X3dmTVg5Z2ZRNUtQWU44Y2FBYjlGbkprX2h0Z2dZSENFX2lUR1hwLVVMS3dqclBneHBQUU1KQlR2VG5RU1hkMi05ZWlXS1R1STJUQnF6ZXpyU2VMZmxtMHZQNktqa3Y5QWJDQjViUzhDN0NWNUFfVkJ0VTBPMFZaWVZpTXpzZFpoVFJQQ1lYbTlZTlgzM0NRVWdNaVhQckZkcU9oVlJzWWNuLVRPdmRwSU41MlRqOHREdDFoY1d3STdRMm9FMEZMeHh2VG04UFIxUFUyN2tXMVpETXZMVElWMlVpX21SV0htbWU5QkUyVTJV?oc=5",
+    "publisher": "GlobeNewswire",
+    "published_at": "2026-12-04T21:00:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
+    "feed_id": "gnews_gpu_capex",
+    "feed_name": "Google News — GPU/Capex",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "6a32a4d2587c85bcc5066ab1415cd40f9d8d03938e9868ccc6c8751e8fe4566c"
+  },
+  {
+    "title": "Goldman Sachs Turns Bullish on 2027 Semiconductors: AI Capex Seen Reaching $2 Trillion, Equipment Segment Most Favored - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSWdoTDNDd0RlYUxkSTBFdzZmNzduMDQ4UDhRSTlVa0hveWZxS3lFX0RoM0tDdjZBd3F5djRRRnhtYWhWX3BrbFdsaTZKeGM4R0V0YVRMVTlRTXR2cVI2WnNSTEt6MlJOSXVmZEx0U2JNZENSM0E?oc=5",
+    "publisher": "BigGo Finance",
+    "published_at": "2026-12-04T20:35:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
+    "feed_id": "gnews_gpu_capex",
+    "feed_name": "Google News — GPU/Capex",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "6c542848e97a4295c50ad8276dcf10353a08edfc4f1e79166b4e5956823a9225"
+  },
+  {
+    "title": "OpenAI revenue concerns drive market selloff - Semafor",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzRBQnh0M3JGMTN1SDRGV2lEQU5vdUN5T2ZFNEJOZUdQSEJjRlN1TGlCTXg5REtpQ2lrN1VxMTR5el9uVXctRGo5WUR4VmFmU0xQbVp6YklCY08wSWRGRlJ1YWlUMFJTUzhXdEdjcUFzbUxpUlhlYURlUGtrNTh3Wm5fVFFnNmdSTmF5TkxiNWI?oc=5",
+    "publisher": "Semafor",
+    "published_at": "2026-12-04T20:00:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "bfacda4d1debeb859c0879e362496283972c0a481451883dec1cd5bec273d7be"
+  },
+  {
+    "title": "【券商聚焦】渤海证券：智能体商业化提速，国产算力迎催化_滚动新闻_财经 - 证券之星",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBILV9lbGhvOTQ0Z3BvQzBDcHNKUzZ0NG82LUl1VkphM3VOYThwdUx2RElOYTZvcllvTGRDMzRsYUlqc3RSbkFfYVFjdl85QkswMnROVjhOdlNaOHZvanRDbQ?oc=5",
+    "publisher": "证券之星",
+    "published_at": "2026-12-04T16:22:50+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
+    "feed_id": "gnews_cn_ai",
+    "feed_name": "Google News — 国内AI产业",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "0575cf3036f72324cdd02eb17880aea71a27998d2c532bc677e96e143f6e0f0f"
+  },
+  {
+    "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+    "publisher": "WSJ",
+    "published_at": "2026-12-04T09:58:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
+    "feed_id": "gnews_ai_commercial",
+    "feed_name": "Google News — AI商业化",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "50f735270ae191989adffb7152e7c540394e50bc6a109c3f1a3b5d06184532d6"
+  },
+  {
     "title": "Anthropic IPO Generates $1 Billion in California Tax Revenue - marketscreener.com",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThhc2s1THRmMnR2SDQzekZPU29lSTlLSHBYdzVzS3RwZmY4SldFNU1saXEwM1l2RTFaWjF3eTlXQVJLSEJNV1hma0J3bXdRRzdhLVlvcWRHTFFlZF9nQ0ZLLU5zUXNJMDRYMnQ1cC1VLXdDV2ZYQXBCcHNVd3JrdC1ndGNXQk1TY29JVUZIMF9qanBwYTdpcjFMVHFhRTJRNFdTYzI0ZlIyU0F6dXgxUWNn?oc=5",
     "publisher": "marketscreener.com",
@@ -15,6 +236,23 @@
       "rss"
     ],
     "content_hash": "d84b383db8571dc5b43267f93cf77d723f2bf200ec3af1715e125d7c0206e689"
+  },
+  {
+    "title": "HPE adds AI governance & billing tools with NVIDIA - IT Brief Australia",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSC1RMW1uVGpnWnJOUkVZN3M5V3JUOTlYQ1RWYlRVdnBPY3hYTHh2UWM4ZDFOU0VhV3BfMGU2cmplMmZkZlEtZWI0YzBOQkVBeHpVQjFHYnhIVm83MzBnM3FEb2tpbmhZMlp6cG5ZeVVqU28zWWt5QWRJRTNrWGJOeDZsZw?oc=5",
+    "publisher": "IT Brief Australia",
+    "published_at": "2026-12-04T08:55:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
+    "feed_id": "gnews_ai_token",
+    "feed_name": "Google News — Token Economy",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "20331e5171d26131b0a0385b2c5b674cf70dd07ac2f2af081e8c3c1a26dcfa2e"
   },
   {
     "title": "Can Anthropic Reach $1 Trillion in Revenue in a Decade? It Might Be Easier Than You Think. - AOL.com",
@@ -119,6 +357,23 @@
     "content_hash": "ffd75d6e49ea35e1cfca68680b87681f1e5d0b2d51588c1bbcf64cef532db0b0"
   },
   {
+    "title": "中国大模型收入破百亿，火山引擎45.1%份额第一 - 维科号",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TXk1eDhBWGdLekFVV2ZPcjhoTUxzQnp3SjZ3eXlKZDVGei1lMk56V3AwUVdYS3Y2T203WXdOZEFZQWlabjBZR3plM1Q?oc=5",
+    "publisher": "维科号",
+    "published_at": "2026-12-03T18:58:19+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
+    "feed_id": "gnews_cn_ai",
+    "feed_name": "Google News — 国内AI产业",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "cdee2a1e18b2bef077e46cb02b6f699da763f8c58ee262dc29002f3c7081d190"
+  },
+  {
     "title": "Anthropic stock eyes an all-time high - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5",
     "publisher": "Yahoo Finance",
@@ -185,6 +440,23 @@
       "rss"
     ],
     "content_hash": "9454a02adcd364c6eb6c300b173f50207fc9944261e3c652baabc620e40b39ad"
+  },
+  {
+    "title": "Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027” - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFpBd29SZ0l0TTl1WUJwckxLeXVkeXZDVXFBRDhEeUoyTEY1SXpLa3RxSk5jMVkxUkthNWkzN2prVjFiTndSSWJMWkdxdnZfTE1DdXd3cjZTWUlRa1Q0UElNR3VUVHUycTBMQURRSkFGSjhYWHJqUlJaSDVhOEFwVEdBWk9mekhEM2d0b0xFV1dlaF9fYkQyOU5COUl2Z0ttTkVQZ0xadmJHN2tJNHBRYmtHYzY3Zw?oc=5",
+    "publisher": "TIKR.com",
+    "published_at": "2026-12-03T04:15:03+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
+    "feed_id": "gnews_gpu_capex",
+    "feed_name": "Google News — GPU/Capex",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "3e75fce7ee4ac6ebb0acd8356f8b797f0db6eb257dc3315e0901fb3af15d5657"
   },
   {
     "title": "OpenAI Is Hitting Serious Financial Trouble - Futurism",
@@ -272,6 +544,23 @@
     "content_hash": "f35bd3eddd5de10750782c354e9c5d75695568a824fa0f372b8396b713d09cbe"
   },
   {
+    "title": "印度政府领投Soket AI主权大模型融资-模型 - 至顶网",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OWDJhdmFhVl9NQjBvd2Vhb0s0d3g4RlNFWFlaOWdDV2d6dzUxQnJYWjFnMjNBR3hHNEVKRG1MRzNCcTRvUjZFaVVxOFRsNmJ0eG4tT0l6TTlRZXAtRnpNcUF4aw?oc=5",
+    "publisher": "至顶网",
+    "published_at": "2026-12-02T11:34:01+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
+    "feed_id": "gnews_cn_ai",
+    "feed_name": "Google News — 国内AI产业",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "e6712045bb8d61e8de7e3a270f87427aa024b0f0c380f98d48e4c70e4d5af634"
+  },
+  {
     "title": "Anthropic shakes off post-IPO slump to surpass debut opening price - Reuters",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5",
     "publisher": "Reuters",
@@ -327,7 +616,7 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10V1hWTGpCOE1oT2h0NDdkSE03UDFZaTRUSFg3aW52OTNBNnJ5R3k3N0JoYkY0RWVSVTB6SjE5Yk9aSWFQVjNvamZQMmhMX3FyLU9FTlJYSm5kRXVnSkZr?oc=5",
     "publisher": "CSDN",
     "published_at": "2026-12-02T01:41:46+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
     "feed_id": "gnews_cn_ai",
     "feed_name": "Google News — 国内AI产业",
@@ -599,7 +888,7 @@
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SWGUtbEdUaG95Z3o1bENDTFFjR0FmSDB3VHZzbTB6RVh6RmpuXzdPVWZUZUdpT0FmUmozVk1CWnZ6aTFLLUxUdWVTbkpCaXN1Y3pUa2dyWi0?oc=5",
     "publisher": "SEMI大半导体产业网",
     "published_at": "2026-11-29T08:59:00+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
     "feed_id": "gnews_cn_ai",
     "feed_name": "Google News — 国内AI产业",
@@ -867,11 +1156,11 @@
     "content_hash": "fdfc5b2f4d77c43aedc0902bf4414db518025ab92882f3bfab23a2d83b838144"
   },
   {
-    "title": "DeepSeek额度收紧背后：大模型商业化压力与国产算力适配窗口 - 同花顺财经",
+    "title": "DeepSeek额度收紧背后：大模型商业化压力与国产算力适配窗口 - 同花顺",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJVF9aZ0pNUjBzRjB3ZGlxMGpRMUIyMTdqVDFGTjM3YkVzQzZJcW4xazNkTC1xdWJKRi1DNVI4RmktOFFCOXI2TEtObUlYRG9oSXkzblJMcDkxS1ZWX2c?oc=5",
-    "publisher": "同花顺财经",
+    "publisher": "同花顺",
     "published_at": "2026-11-27T15:35:30+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
     "feed_id": "gnews_cn_ai",
     "feed_name": "Google News — 国内AI产业",
@@ -881,7 +1170,7 @@
       "news",
       "rss"
     ],
-    "content_hash": "bd482eda2e7a81e0b58dabce00001e9e18fd6649916264fdf031d9e6efb4f670"
+    "content_hash": "7cabf71f1ba911e4d04341302c8cd345fdaffe2600b729058c9560e35a65d94a"
   },
   {
     "title": "Prediction: This Will Be Anthropic’s Stock Price by the End of 2026 - Yahoo Finance",
@@ -1007,7 +1296,7 @@
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZS1hoNHdIaUd4VnZQcGhCNy0waGhLb01vZWs1RXNJNGxSaWlCd1J0VF9QMTZ5NHVyYkZrNHV5T1BmVWhuNEVTMk91RmRHQVFheVE5T1lRSUFXSmxtMDBqTQ?oc=5",
     "publisher": "ThePaper.cn",
     "published_at": "2026-11-27T07:08:00+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
     "feed_id": "gnews_cn_ai",
     "feed_name": "Google News — 国内AI产业",
@@ -1534,7 +1823,7 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zNnlCZGRjOXo0Q05ybUozN1E0TkNhWmlvXzV0dDVYR2pCcExmVHdxSWg1RzRla2lOQng4cGYycVdmemJmbXFfMjVGa2REbkprSW5iSlVGQWc4YkxfOGczRmtKYk5NUTBQLTdaMGt2c3JTbS1zdXpwSjFNUEljUQ?oc=5",
     "publisher": "China Daily",
     "published_at": "2026-11-23T23:06:53+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
     "feed_id": "gnews_ai_token",
     "feed_name": "Google News — Token Economy",
@@ -1785,23 +2074,6 @@
     "content_hash": "94f1cff382bb766b6110e5f5a3f426f8894859a49d2c6c6b25639fc6934c2c4c"
   },
   {
-    "title": "Nvidia Stock: 5 Reasons the AI Trade Has Only Begun - I/O Fund",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NLaWJHLWN3X1FGazdDLUliSW9zUVZwa2l4RV96bDJYLUNxYVZwQ2FGX00zaG00aHBqb3cyaHpZd0Y2Nld5UnoxbnBtQ21Xcm9tVEdta0N5OUZuZ0dPTGN4X2VaU3MyNkh0SjE4bWJQWHNwMURQWGhsMDhDNmZUdVJB?oc=5",
-    "publisher": "I/O Fund",
-    "published_at": "2026-11-20T23:33:42+08:00",
-    "collected_at": "2026-11-24T18:38:31+08:00",
-    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
-    "feed_id": "gnews_gpu_capex",
-    "feed_name": "Google News — GPU/Capex",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "9b3636c91b4f9e666dcb40bf03aedfa6cf1d9ce66e3c88e0c95f81442524bbc0"
-  },
-  {
     "title": "Anthropic万亿IPO冲击波：智谱、MiniMax大跌，市场或重估大模型定价逻辑 - 36氪",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SVTNpZGEyRmRDdDdfQVNWRXg4ZXRGYVFONHNZYlF6WXNUX3plbzhqMTl3UjBGZXQ0NWh2SU1hUGVfME5zY3U3TDhBc1B0QQ?oc=5",
     "publisher": "36氪",
@@ -1819,11 +2091,28 @@
     "content_hash": "b87165d0535d761271e0f4c0d83d4773ae1babfdc9a30b19c9366c7709175755"
   },
   {
+    "title": "Nvidia Stock: 5 Reasons the AI Trade Has Only Begun - I/O Fund",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NLaWJHLWN3X1FGazdDLUliSW9zUVZwa2l4RV96bDJYLUNxYVZwQ2FGX00zaG00aHBqb3cyaHpZd0Y2Nld5UnoxbnBtQ21Xcm9tVEdta0N5OUZuZ0dPTGN4X2VaU3MyNkh0SjE4bWJQWHNwMURQWGhsMDhDNmZUdVJB?oc=5",
+    "publisher": "I/O Fund",
+    "published_at": "2026-11-20T16:00:00+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
+    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
+    "feed_id": "gnews_gpu_capex",
+    "feed_name": "Google News — GPU/Capex",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "9b3636c91b4f9e666dcb40bf03aedfa6cf1d9ce66e3c88e0c95f81442524bbc0"
+  },
+  {
     "title": "NVIDIA’s (NVDA) Strategic Investment in Ohio Data Center: Securing Future Growth - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0NpSnV3UHBFdml4OFhuY3NpVGhIcE9IVGIya3ppZXpuWmN6VlU2Q003anRHcnM1Z042V2lNX1NmVEFfOHYyV3BrVU5UQTN3TjJuTFlzd1JzSWtOakhsSk14VUhwbWIxSUV4cmxiNDVQYnhZNzR5YzlJMXdqMDdDbjZxdGRjWThGem0tYVR2akhRcFBOamlranVkWGdWZmNpaU0w?oc=5",
     "publisher": "Yahoo Finance",
     "published_at": "2026-11-20T16:00:00+08:00",
-    "collected_at": "2026-11-29T16:14:33+08:00",
+    "collected_at": "2026-12-05T16:42:54+08:00",
     "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
     "feed_id": "gnews_gpu_capex",
     "feed_name": "Google News — GPU/Capex",
@@ -3109,294 +3398,5 @@
       "rss"
     ],
     "content_hash": "069ce2a13056fc9869c08469e2191473294ac68251f8d46d7c86d089376dde61"
-  },
-  {
-    "title": "Morgan Stanley’s Shalett ‘Incredibly’ Bullish Despite AI Turmoil - Bloomberg",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYm5JdmlJWkdGbUVRd0NyNG9KV1c4eEZsaXdQTTNCc3VaNXczLWNZcjZiS0JxTFVKc0RPcTNqWnBadEF0dnNfUHVUcUhBaVJneDhmaHlublo2OWlrSkpNdDQ5RHFjWWdqQU5xNFh4ZmJKUUd4MmxSWlFIY3JnV2VMeUFPTHhCQzNsYnlBZlFQVmhlMGpMRTRMSTBRZE9VVTZHc1JoY1V2RlBhMlFtX0tnRmNCMA?oc=5",
-    "publisher": "Bloomberg",
-    "published_at": "2026-11-14T06:22:59+08:00",
-    "collected_at": "2026-11-16T15:33:47+08:00",
-    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
-    "feed_id": "gnews_gpu_capex",
-    "feed_name": "Google News — GPU/Capex",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "1d3b1e219fa323165a32955440973816def0a353d95cb089f5665bd07cda12f4"
-  },
-  {
-    "title": "NVDA, the CapEx Cycle & the 2027 AI Outlook - ETF Database",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUmRKOUxLaE4ycWJYZjZGc00zSmxhWnBqT1paQmtpemNCTDFoQ1ZxN041Vk5MTU8tY0ZPa1VMUzItZ2RwNFNlMXo3VnFjR1MyREVuelRqaXNxV0JhMFIxaFQzdjR0M1VZd1BfT1ZiLWZ3WTM1UDFtMmpuUXNhRmFfUkFoSGlmbEpFdEE?oc=5",
-    "publisher": "ETF Database",
-    "published_at": "2026-11-14T04:18:43+08:00",
-    "collected_at": "2026-11-16T15:33:47+08:00",
-    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
-    "feed_id": "gnews_gpu_capex",
-    "feed_name": "Google News — GPU/Capex",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "b30610224b5e0d52dcae3ea02e97ef4b5b7f9e80de96cf34cb93cd3606a66e0b"
-  },
-  {
-    "title": "Nvidia investors are finding out what Jensen Huang's exit means for the AI trade's biggest stock - Business Insider",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeE1GZFRBLU0zQUtlcjR0bGJsVVRWd3NXeUtvbktlQlA2Y21CY3dGdkxpMWV6MGRnTDREOWd1ZklUclFUM2Rwd1BVeVRjLVNnNkI3NHFsbkxuTXdZcWhqaV9nQUduWGFjZVBXUEU4M2xjZVlOU0xOVVJvQm1BeTlZcHdSaF9TLVB4dWw5MGhCczBhR3pJQ2ljX2F6LTdOMVp1eVBR?oc=5",
-    "publisher": "Business Insider",
-    "published_at": "2026-11-13T18:50:00+08:00",
-    "collected_at": "2026-11-14T15:17:06+08:00",
-    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
-    "feed_id": "gnews_gpu_capex",
-    "feed_name": "Google News — GPU/Capex",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "d22c160a193a609e2ca1d44021a1baa4c8722fb05022c6a8285084191625825c"
-  },
-  {
-    "title": "Anthropic估值缩水，压力给到国内大模型公司 - ThePaper.cn",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VllTLUt2bUhCMnp2dW1oRWc5bjBsa1o2UVFsWGhuUlNuODV3QWh1YXNZRk9JaXlGSDlFR0dpbTJ5OXl1SGVSNHl5Q090OVRBcmthaVBCU0UxWHJ4VmU4TQ?oc=5",
-    "publisher": "ThePaper.cn",
-    "published_at": "2026-11-13T15:14:02+08:00",
-    "collected_at": "2026-11-16T15:33:47+08:00",
-    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
-    "feed_id": "gnews_cn_ai",
-    "feed_name": "Google News — 国内AI产业",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "05892896f4a55847a849e449dc96a24c41cff33d5d3777ba848458b387ad4273"
-  },
-  {
-    "title": "Gondola doubles revenue as its team builds more with Codex - OpenAI",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKMTBPN0FPc1ZkXzVUNk5ER055RWJwMGNkM2hXSmV3QTNtcVNBdk9ZTVZ5V2ZxQXFxRTdiMlQzU3lJX1dfbHRPMEpoek85UmdxNXBGbnJMeUVzNmpiNVRSMFZHNA?oc=5",
-    "publisher": "OpenAI",
-    "published_at": "2026-11-13T07:12:37+08:00",
-    "collected_at": "2026-11-13T15:32:11+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "f3d20c7c180c1cf611dc87d655c2a5509d5c08d7fa2babcd3874d80a3f7648eb"
-  },
-  {
-    "title": "Anthropic’s IPO Price Isn’t So Outlandish. Here’s the Case for the Stock. - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1USjhqd0lCMDVDNGJneXpZbzBrVVE1WW80X28yNDVCYzg5dzhBazVsUEc4Z0UyUHRQWVVSZ2JYeGU5dHA4ZUUxZGI2M2pBNGRjVGZ6V1Z2QldrckFBdmMwT0JBc0lObTBWVUpzV0F0WFZidTBwV0hSc3dfWQ?oc=5",
-    "publisher": "Barron's",
-    "published_at": "2026-11-13T06:01:00+08:00",
-    "collected_at": "2026-11-13T15:32:11+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "2c07921cba7f4a8144adff66c7f02bf19608dab71d989cea59be552c8f6bd748"
-  },
-  {
-    "title": "OpenAI Reportedly Raises $15B At $1.25 Trillion Valuation - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjJCXzFPZDhMNE1EUFlsUFROeFQ2MWZ5aHdCekd1dGtiNlhPaGN4X1I2VUxmYmZ6eXJBbF9Ddldzc2I3ZkwyQ1pVTEVkX1VZcFVxWXFXbi0zWmVVSTF1ZVp0NlZKSURhYkVrR2w3NnNXQXNvVUZxOFVxSkJQQTFnbTk5cWhtRXdQeFZmZkpvTkhDZGo2bzFOVk5pNA?oc=5",
-    "publisher": "Yahoo Finance",
-    "published_at": "2026-11-13T03:26:22+08:00",
-    "collected_at": "2026-11-15T15:28:12+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "999580dda06d4cb4ee3506f4e89134c6fa1004d05dc07c3f06d4c65700024051"
-  },
-  {
-    "title": "Baidu Unveils Latest ERNIE Models Amid Broader Full-Stack AI Lineup, and Debuts Token Exchange to Power Intelligent Organizations - 巴士的報",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOXVzWE9SOGt2czA4X0NUb0VVSzJxRGk5REk2OFNraTJ3TlRaSHJ0dVloMF9JZ2s2blhTNzZkcGItQzBsZTR4VVhfUnhQcGlRdllmMUNOSlJpSkNfZEpuTzFnUXVqNlRsa19RWlpadjN2TzlHYTFGd3JRS1Y5WlRmbTFIY2ZvdHNiMUpEYVFkdkpCZjRQTklHWW1xMENoTzBGckVpTmV6alZVNUZSX05VX001eXR6NVg3dHRtcVgzRjQzRHd6b2RHR014b2U4Smw2cllUUllTS2U1WjB0NDJrTnFZZkt4ZHRCQXlKSGtnRlB2ZzRqY1JGYW1jNXZxSi01eWdDU0h1SjlyOGMz?oc=5",
-    "publisher": "巴士的報",
-    "published_at": "2026-11-12T22:08:00+08:00",
-    "collected_at": "2026-11-15T15:28:12+08:00",
-    "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
-    "feed_id": "gnews_ai_token",
-    "feed_name": "Google News — Token Economy",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "ea5509936cd2680670f943ea10c15e574c3b851033fd9dc54c7f9b527d28cba6"
-  },
-  {
-    "title": "Best Local LLM for Coding: $0 Weights vs $2 API [2026] - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTURBcWwzSTRiUHpabHFqcmc2czJzSnNDUzduR1dJdzlVenFteDlmVUdLOHdnWXVZMzZMdXd1R3MxTWg2SlZXOG8zanE2N21uTHNjamtpSk1zRGxlMU9QbF9Ca0J2NU9fd3RZbUdycS11WE9qRWY1bVA5Q3RzM28?oc=5",
-    "publisher": "shattered.io",
-    "published_at": "2026-11-12T16:00:00+08:00",
-    "collected_at": "2026-12-04T09:40:22+08:00",
-    "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
-    "feed_id": "gnews_ai_token",
-    "feed_name": "Google News — Token Economy",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "4136adfdc65f81452c142523badcf90e3633298719ae22b42b9ad9361ef2ec65"
-  },
-  {
-    "title": "Jim Cramer: This is the bet you're making if you buy the Anthropic IPO - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUU1UTJ3dnVtQlBEN3FnbnhzUmVuUFd4UTdfOVQ4bW9lb1dXUVVqa3dPOXR4d0tWazhrdHBqajgwdnFEVk55UmIzZnF4MUR0ZnI0SVA0N2gxU0dObDBsSmNUY3N6NWlSYUd0VE1TY2NtT1Zta2hGbU9iSWtmaUxWdUN5ZS0xZw?oc=5",
-    "publisher": "CNBC",
-    "published_at": "2026-11-12T07:30:48+08:00",
-    "collected_at": "2026-11-12T15:55:33+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "9be1b161eb57935cd8eeff28975c03fbaf4ff5a3c42a540408d4cbea8669b900"
-  },
-  {
-    "title": "最低三折卖Token！大模型厂商，首次卷向“双11” - 华尔街见闻",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NME5VdUdGV0JqaDBGNHI5ay1wNmJmQm01VGtoRXJ3R3hTcDhQSU1qNF9zTFY5TmNMdHZ2dmFnT3RJLUZxR2ZfbUhYYkJXSWJxbnZr?oc=5",
-    "publisher": "华尔街见闻",
-    "published_at": "2026-11-12T06:46:00+08:00",
-    "collected_at": "2026-11-12T15:55:33+08:00",
-    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
-    "feed_id": "gnews_cn_ai",
-    "feed_name": "Google News — 国内AI产业",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "6f6336487c49529accc159e2927a071448e3ea38601bba68efff10c71027d80b"
-  },
-  {
-    "title": "Anthropic: We See the Stock as Undervalued in the IPO Pricing Range - Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnU4YmpTb3AxQWJUZ3BmVjRuMTctbElqVWlpNWp6SlhTLUJqNGUweGo2YlJZYWpjbHdORUxDWHhnNWhQRHhCdE43SzZlZlJwQ0lZRTVsQVZzV2NRV0NrNUhHNklsa1dYWnFrSElyLVZPTTc2a3BNMFNzaW03SXF2WDIyUVF6cUpyNGQ1MzM2NkFLNWloOWNJYlhwME4?oc=5",
-    "publisher": "Morningstar",
-    "published_at": "2026-11-12T05:41:09+08:00",
-    "collected_at": "2026-11-15T15:28:12+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "9c9703e5427830c4c349233ef8f1644177dc63c79eb835dcf60a2839a9b0cae9"
-  },
-  {
-    "title": "Goldman Sees Anthropic Revenue Hitting $685 Billion by 2030 - PYMNTS.com",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPODBhLXo1aFlyLWtBMEhyVlhEN0NHNkhLWXhla245dzlIekJ1bWlQUmZkVzRtSGpCeTVNY3k3V2VQLS1RTDU4TmZsazNJdUdyWTR0UjhPMXZsYkRudUhzVmp4Si1odTBCcmF4dXVBdDlNNU9DOExmcVR2ZDdNQno3cjZWVnZpTmEtRU5kRVBtNkgySEszdmp0eG45cmZrX1E0dHRtcU55S3dyejlWVENYdTBrZGJwQkk?oc=5",
-    "publisher": "PYMNTS.com",
-    "published_at": "2026-11-12T03:14:51+08:00",
-    "collected_at": "2026-11-12T15:55:33+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "d42a083073b0ab3d983f7da64ec1c5ff927d7717a31e40a132207a5269cb4f01"
-  },
-  {
-    "title": "浦银国际:《大模型行业：能力兑现，增长加速｜投资分析》 - 发现报告",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vdUZnY25xYXlCb0Q5eGpEU1RTc2kwb05kLVJsT2d4ZlJnN2M3alZveURfd2VaYzYyaFpWcy1UYkNIcEtpNC1PYTJXUlE1eTR0?oc=5",
-    "publisher": "发现报告",
-    "published_at": "2026-11-11T22:25:54+08:00",
-    "collected_at": "2026-11-14T15:17:06+08:00",
-    "query": "(大模型 OR AI模型) (API价格 OR 融资 OR 商业化 OR ARR OR 收入)",
-    "feed_id": "gnews_cn_ai",
-    "feed_name": "Google News — 国内AI产业",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "d404f459e18eb7accf72118979346c89d9c713049b63b4c8fbb08c6abf449e82"
-  },
-  {
-    "title": "Is It an Opportunity to Buy Nvidia Stock as NVDA Forward P/E Falls to 15-Year Low of 11.7 Times? - TradingKey",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUFBBa3VDMlJpdmQyd3U4ejhrT3NreThBWTNVYkxtMFdVbDNFbC0xbkR2MjZ0cXBXWGtQYXNsa1JveEx6c1RSa3V2NGJMTkc5aWVnSXFNT3VETHNUbHl5blNrRDE5ZG5Vcl9VTGtTUzI5Q3BQdUZVN19ySmpUQ2xQMFVLMndJNHhKa2o3YXhkeUJOQl9FN3F0cWRLcW9BMm9sZjR6QWxic28tZHhDQVUxQkZCajJuRmlvWlpKMzdCMlBwV18yN3dDdFVLd1FrYTQ?oc=5",
-    "publisher": "TradingKey",
-    "published_at": "2026-11-11T21:50:33+08:00",
-    "collected_at": "2026-11-15T15:28:12+08:00",
-    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
-    "feed_id": "gnews_gpu_capex",
-    "feed_name": "Google News — GPU/Capex",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "61e256344b5e86bd354b04818cd3523decf08d633078df55547b195bc8ea0b4a"
-  },
-  {
-    "title": "Anthropic: We See the Stock as Undervalued in the IPO Pricing Range - Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1hSaVQ0ZjlQWE1Oa1JBZXV4YmM4eTM1MmNYMnlTd1hMZ2x2NWFNaWp3NUFjZFRvMWN0azRLZVdQelkwWS13V1F0dFh2eHRjZ1ZuNExQOXd1c2lnUmxsMGNFUUtmeUxmUHloZzJvb3pfOUljQ2lXS25JRDUwWGhtb2hBcGRoRU9iWHZyd1h3NjZOYkE4SW94eFZxbW8?oc=5",
-    "publisher": "Morningstar",
-    "published_at": "2026-11-11T19:19:06+08:00",
-    "collected_at": "2026-11-14T15:17:06+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "9c9703e5427830c4c349233ef8f1644177dc63c79eb835dcf60a2839a9b0cae9"
-  },
-  {
-    "title": "Fiduciary Firewalls for Autonomous Agents: Turning Ephemeral Token Revocation into Defensible… - DataDrivenInvestor",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQODRiTGZNcGJlRzVsZTJuajJTMUZybTNSTHRRQnFYNHpLZ3ZtNHZMOVltSnZRaUZtSmR5SkR5aFBxLTc4QlYtSFMyYkREak9tbnh6YU1pREJkSTVzZ3VTaGR6RXNlcTVpcGk1aU1iOVdkVDBUY0hqWWx3MzB4YmFXbGZ5TWMyakxaS01xcV9Nc2RhSUFBbWVwak03SkRfaUtiNXZYN1VSRThXV0ltbWptc1laQ1NNNkZZQkE0Xzd2TmwwdkZBSFB5X1dST1p3SE5FRTBxTnJPQWZJMVE?oc=5",
-    "publisher": "DataDrivenInvestor",
-    "published_at": "2026-11-11T19:10:55+08:00",
-    "collected_at": "2026-11-16T15:33:47+08:00",
-    "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
-    "feed_id": "gnews_ai_token",
-    "feed_name": "Google News — Token Economy",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "548389ddb9042ad4d048c6073f58e0e427e22ab4628bdefb27044d803137037d"
   }
 ]
