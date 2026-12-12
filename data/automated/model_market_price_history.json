@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:00:10+08:00",
+  "generated_at": "2026-12-12T23:17:11+08:00",
   "source": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
   "method": "daily interval reconstruction from an append-only price-change log",
   "records": [
@@ -12918,12 +12918,12 @@
     {
       "date": "2026-12-11",
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::market_route",
-      "value": 0.246,
-      "blended_cost_usd": 0.246,
-      "input_per_m": 0.12,
+      "value": 0.2005,
+      "blended_cost_usd": 0.2005,
+      "input_per_m": 0.05,
       "output_per_m": 0.48,
       "currency": "USD",
-      "event_type": "archived_price_interval",
+      "event_type": "archived_price_change",
       "provider_model_id": "deepseek/deepseek-v4.1-flash",
       "source_name": "OpenRouter daily price-change archive",
       "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
@@ -12934,10 +12934,10 @@
     {
       "date": "2026-12-12",
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::market_route",
-      "value": 0.246,
-      "blended_cost_usd": 0.246,
-      "input_per_m": 0.12,
-      "output_per_m": 0.48,
+      "value": 0.238,
+      "blended_cost_usd": 0.238,
+      "input_per_m": 0.14,
+      "output_per_m": 0.42,
       "currency": "USD",
       "event_type": "archived_price_interval",
       "provider_model_id": "deepseek/deepseek-v4.1-flash",
@@ -17702,10 +17702,10 @@
     {
       "date": "2026-12-12",
       "metric_id": "token_blended_cost::moonshot::kimi_k3::market_route",
-      "value": 5.6898,
-      "blended_cost_usd": 5.6898,
-      "input_per_m": 0.192,
-      "output_per_m": 15.9,
+      "value": 3.6,
+      "blended_cost_usd": 3.6,
+      "input_per_m": 1.5,
+      "output_per_m": 7.5,
       "currency": "USD",
       "event_type": "archived_price_interval",
       "provider_model_id": "moonshotai/kimi-k3",
@@ -39782,12 +39782,12 @@
     {
       "date": "2026-12-11",
       "metric_id": "token_blended_cost::moonshot::kimi_k2::market_route",
-      "value": 2.0175,
-      "blended_cost_usd": 2.0175,
-      "input_per_m": 0.95,
-      "output_per_m": 4.0,
+      "value": 1.616,
+      "blended_cost_usd": 1.616,
+      "input_per_m": 0.65,
+      "output_per_m": 3.41,
       "currency": "USD",
-      "event_type": "archived_price_interval",
+      "event_type": "archived_price_change",
       "provider_model_id": "moonshotai/kimi-k2.6",
       "source_name": "OpenRouter daily price-change archive",
       "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
@@ -39798,10 +39798,10 @@
     {
       "date": "2026-12-12",
       "metric_id": "token_blended_cost::moonshot::kimi_k2::market_route",
-      "value": 2.0175,
-      "blended_cost_usd": 2.0175,
-      "input_per_m": 0.95,
-      "output_per_m": 4.0,
+      "value": 1.616,
+      "blended_cost_usd": 1.616,
+      "input_per_m": 0.65,
+      "output_per_m": 3.41,
       "currency": "USD",
       "event_type": "archived_price_interval",
       "provider_model_id": "moonshotai/kimi-k2.6",
@@ -39883,7 +39883,7 @@
       "first_date": "2026-09-10",
       "last_date": "2026-12-12",
       "days": 94,
-      "archive_events": 146
+      "archive_events": 148
     },
     {
       "metric_id": "token_blended_cost::alibaba::qwen38_max_prime::market_route",
@@ -40011,7 +40011,7 @@
       "first_date": "2026-07-28",
       "last_date": "2026-12-12",
       "days": 138,
-      "archive_events": 34
+      "archive_events": 37
     }
   ]
 }
