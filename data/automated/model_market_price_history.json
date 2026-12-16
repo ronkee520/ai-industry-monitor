@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:58:15+08:00",
+  "generated_at": "2026-12-16T20:01:38+08:00",
   "source": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
   "method": "daily interval reconstruction from an append-only price-change log",
   "records": [
@@ -11942,10 +11942,10 @@
     {
       "date": "2026-12-16",
       "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
-      "value": 1.0575,
-      "blended_cost_usd": 1.0575,
-      "input_per_m": 0.55,
-      "output_per_m": 2.0,
+      "value": 1.122,
+      "blended_cost_usd": 1.122,
+      "input_per_m": 0.66,
+      "output_per_m": 1.98,
       "currency": "USD",
       "event_type": "archived_price_interval",
       "provider_model_id": "deepseek/deepseek-v4-pro-0813",

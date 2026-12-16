@@ -1,5 +1,22 @@
 [
   {
+    "title": "U.S. GDP Faces AI Spending Cliff With No Safety Net, While Nvidia (NASDAQ: NVDA) Already Prices In The Pain - Foreign Policy Journal",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPajJRbFE0RGZzV2h1MnFIM1pudzZCVmVTVlV2dUNHMk5XOFVoTGc0VTltZFprRkRxMUFHUDZUTTlTQmpUU1hTUkJweDJRTko3aVE4SjlIcHhjbWZvVDJDMmxzTmJNSEo5R0F5N3prMTJWQXhkZ2hEUUdweEE3V1Z0VFZYdVVCX2NQdzJlRW1PTWx0NDVaUlhFT003bnFaV2VfZ2JteEJPamlyWXI1NTNneTdyTUNUeWxoaFFYNGQtQ3BsQzBtWWlsOEJpeDZNQnluc2hOd1A2WTlRaWhuZzNtS1RLYzE4QQ?oc=5",
+    "publisher": "Foreign Policy Journal",
+    "published_at": "2026-12-16T06:57:00+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
+    "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
+    "feed_id": "gnews_gpu_capex",
+    "feed_name": "Google News — GPU/Capex",
+    "feed_tier": 2,
+    "status": "pending_review",
+    "tags": [
+      "news",
+      "rss"
+    ],
+    "content_hash": "232b4fb6d04633f917857cbcd7df369da7378105eab33d512de3f4aaf0c1b2d4"
+  },
+  {
     "title": "大模型API价格战真相：六家主流服务商选型与成本测算指南 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTVJDcU9xVEpuV0tYakJpUWNITFRsOGc4M3hWVFprQlB2dVRBU3FxclRoX1Mta2JveUF2MXlKa2RZamVhN1FWWE0yY2JncFBVWkhRZEhKblBKQ09CaUhR?oc=5",
     "publisher": "CSDN",
@@ -21,7 +38,7 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2xVcjBrUWQ2RExUbEtrXy1nYmt0dEVSOVd0WFZ6YnFfbzZXcEc4ODBhX3dsLWVxcG1tQTJuWExMcEZpT2k5VFNGSlZKYTBMbEVLWVh6WU1wNkp3a2lzRFFmdmxCbUVJMHFGSDRnRUJDRmJBSlBBcmd2RE1MUmNJdUgxTkV5bXp3WnRjYm8wOUdvMU1LNlNFUS1UUEcyeGktOHI4?oc=5",
     "publisher": "Seeking Alpha",
     "published_at": "2026-12-16T01:09:12+08:00",
-    "collected_at": "2026-12-16T03:58:19+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
     "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
     "feed_id": "gnews_gpu_capex",
     "feed_name": "Google News — GPU/Capex",
@@ -106,7 +123,7 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSG9MVnpUNHVNZVdZQ3ktcnBMSmdUSGNCOUk4WEZfNmUxM3FIdm9LS1lONnNDVVpsc1o3eURFUEthcHhsUGtJUnMzcUVTQS1ZZHFKUGxNNUd1N3pCZVBlQTQ4RlU2blNPQ3FLeUs5VjkwU0pBY3RqOWpnQ2JCZXN4WnhEaDA4czgtUldhRXY1NW52Q2Z4UVBhckNoS1R6U1U0?oc=5",
     "publisher": "MLQ.ai",
     "published_at": "2026-12-15T14:35:02+08:00",
-    "collected_at": "2026-12-16T03:58:19+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
     "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
     "feed_id": "gnews_gpu_capex",
     "feed_name": "Google News — GPU/Capex",
@@ -140,7 +157,7 @@
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wRlB4aGtudmdSZTY1WkhobFp2Ymd2a2NhUmM4blNjWW9aekNDN25XRF9LdzFnamE2a1hiQXIxQ0hFVWhBMnlRUmpHc3JxYk1Wa1pFaEFKb3RUMVdPT0o4eWk4U1d0NmJYVHYyUDFEcjAxRUk?oc=5",
     "publisher": "KoreaTechDesk",
     "published_at": "2026-12-15T10:12:00+08:00",
-    "collected_at": "2026-12-16T03:58:19+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
     "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
     "feed_id": "gnews_ai_token",
     "feed_name": "Google News — Token Economy",
@@ -412,7 +429,7 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzNlWHF4aWhjbkZGX09SclUzRVV1QnV0RGtHV3pwNEtsRTBUT3F4TzVRRzNkbGNrS3VfeERRWnRwNUM3VlVCVnduWGs2eV9ueWdpSTRUU1AxZE1wTEpQZkpRbHFTQ1FvbVNQNEZ4b2tOOWpPMFZxX2JGTHVxSmcwd0N0YWZJMW9XWG1lazRFaFBKeEloR0dQR2kydjNjWERvN3Q4Zm5WU2llQ3dKSmY5dFpsQmk3Zk0?oc=5",
     "publisher": "TIKR.com",
     "published_at": "2026-12-13T17:11:15+08:00",
-    "collected_at": "2026-12-16T03:58:19+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
     "query": "(NVIDIA GPU OR AI data center OR cloud capex) (H100 OR H200 OR B200 OR AI investment)",
     "feed_id": "gnews_gpu_capex",
     "feed_name": "Google News — GPU/Capex",
@@ -582,7 +599,7 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXcwbUVSOG9mM2NFSnQyMzVJc3ByREFZbzRvclBBbTJvczdzaE9yMWtzZlM4NjFUbXBYQ3lSRzdNMzJVSHEwSDRyaWdlQ2pkZ1JlelUyZy1WV1JzT0ZmdXV1aFNBSm9zT2VKUVZGN0d1QmNyNkpJOTIxdlFHLUxYd1M5ZGU1bWFPWGw4cnRfNi0?oc=5",
     "publisher": "shattered.io",
     "published_at": "2026-12-12T09:45:48+08:00",
-    "collected_at": "2026-12-16T03:58:19+08:00",
+    "collected_at": "2026-12-16T20:01:41+08:00",
     "query": "(API pricing OR token price OR token cost) (LLM OR large language model OR AI model)",
     "feed_id": "gnews_ai_token",
     "feed_name": "Google News — Token Economy",
@@ -3381,22 +3398,5 @@
       "rss"
     ],
     "content_hash": "3aa1cc678b0fcea88b31447641d94087b462a58c705e4e7c007d14420149670f"
-  },
-  {
-    "title": "Anthropic IPO: The case for a trillion-dollar valuation is taking shape - Finance Magnates",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNW9zV2N2VGQ0Tmp0UWV2aHZjMVpBbi1MTGpnUTlJOXRDODh5UHRYUmhxdzJ2eHVPT1BrT1J0V3llQjBfQ1o1MTJLVmhKTnhHWlVQMmQ0VEJKWUpGZXBkT0Vlc2VoM3BfMUY2TTZKdFpNQWltcUtfendOdUIzRUtvdHEzeTVrVXVFWnRfMzlxQ1N0UzVyVDRZMEpobnhia1RuTDlrSEZBQ3AydTNkRjQ0NThqeElYV21ZNFZRSXJrNA?oc=5",
-    "publisher": "Finance Magnates",
-    "published_at": "2026-11-24T13:58:03+08:00",
-    "collected_at": "2026-11-24T18:38:31+08:00",
-    "query": "(OpenAI OR Anthropic OR DeepSeek) (ARR OR revenue OR funding OR valuation)",
-    "feed_id": "gnews_ai_commercial",
-    "feed_name": "Google News — AI商业化",
-    "feed_tier": 2,
-    "status": "pending_review",
-    "tags": [
-      "news",
-      "rss"
-    ],
-    "content_hash": "f92c8f809c19e25ad117e636412edf7339364d2e47e3ed207a4f64f2e0b8cb57"
   }
 ]
