@@ -1,10 +1,10 @@
 {
   "status": "degraded",
-  "generated_at": "2026-12-17T14:50:23+08:00",
-  "sources_ok": 16,
+  "generated_at": "2026-12-18T14:07:59+08:00",
+  "sources_ok": 17,
   "sources_total": 18,
-  "sources_failed": 2,
-  "source_success_rate": "16/18",
+  "sources_failed": 1,
+  "source_success_rate": "17/18",
   "pricing_total": 31,
   "pricing_missing": 2,
   "pricing_sample": 0,
@@ -17,6 +17,6 @@
   "warnings": [
     "2 pricing records have null values",
     "2 business records have null values",
-    "2 sources are unavailable or using stale fallback"
+    "1 sources are unavailable or using stale fallback"
   ]
 }
