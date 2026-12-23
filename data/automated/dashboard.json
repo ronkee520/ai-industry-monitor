@@ -2,7 +2,7 @@
   "meta": {
     "title": "AI Industry Monitor",
     "subtitle": "AI产业与大模型商业化监测 Dashboard",
-    "generated_at": "2026-12-22T15:15:18+08:00",
+    "generated_at": "2026-12-23T14:50:16+08:00",
     "schedule": "每日 09:00 (Asia/Shanghai)",
     "data_policy": "公开可引用数据。sample/missing/manual_required 标记明确。",
     "fx": {
@@ -20,28 +20,28 @@
   },
   "overview": {
     "cycle": {
-      "generated_at": "2026-12-22T15:15:18+08:00",
+      "generated_at": "2026-12-23T14:50:16+08:00",
       "stage_id": "commercialization",
       "stage_label": "商业化兑现期",
       "stage_description": "产业发展代理不低于55且价格动量/过热代理低于70。它表示技术、商业化和资本投入的综合证据较强，不等同于全行业已盈利。",
       "industry_development_score": 75.2,
-      "risk_crowding_score": 34.5,
+      "risk_crowding_score": 35.0,
       "risk_note": "仅为市场价格动量/过热代理：使用3个月动量、上涨广度与距52周高点；未接入Forward P/E、EV/EBITDA、ETF净申购或融资拥挤，不能称为完整市场拥挤度，也不能单独作为交易信号。",
       "risk_components": {
-        "momentum": 26.2,
+        "momentum": 27.7,
         "breadth": 10.5,
         "proximity_to_52w_high": 69.4
       },
       "risk_details": {
-        "score": 34.5,
+        "score": 35.0,
         "available_component_weight": 1.0,
         "components": [
           {
             "id": "momentum",
             "label": "3个月价格动量",
-            "score": 26.2,
+            "score": 27.7,
             "configured_weight": 0.4,
-            "raw_display": "中位收益 -19.1%",
+            "raw_display": "中位收益 -17.8%",
             "formula": "score = clip(50 + 1.25 × 观察池3个月收益率中位数, 0, 100)",
             "sample_size": 19,
             "sources": [
@@ -70,7 +70,7 @@
             "minimum_sample_size": null,
             "inclusion_status": "included",
             "effective_weight": 0.4,
-            "contribution": 10.5,
+            "contribution": 11.1,
             "weight_amplification": 1.0
           },
           {
@@ -626,7 +626,7 @@
         "industry_formula": "产业发展强度 = 技术成熟度×30% + 商业化兑现度×35% + 资本投入强度×35%；缺失整项时对可用权重归一化。",
         "industry_calculation": "67.1×30%=20.1 + 59.6×35%=20.9 + 97.8×35%=34.2 = 75.2",
         "risk_formula": "价格动量/过热代理 = 3个月动量×40% + 上涨广度×30% + 距52周高点×30%。",
-        "risk_calculation": "26.2×40%=10.5 + 10.5×30%=3.1 + 69.4×30%=20.8 = 34.5",
+        "risk_calculation": "27.7×40%=11.1 + 10.5×30%=3.1 + 69.4×30%=20.8 = 35.0",
         "normalisation": "所有异量纲原始值按预先公开的锚点线性映射到0–100并截尾；不使用当期样本的min-max，避免样本变化导致历史分数漂移。",
         "missing_policy": "缺失值不填0、不默认50；在同一因子内仅对可用子因子重新归一权重，并披露权重放大倍数；企业客户等口径不一指标低于3家公司时退出计分。",
         "threshold_calibration": "35/55/70/85为透明的研究型经验阈值，尚未经长历史回测或德尔菲专家法校准；因此同步披露50–60发展阈值、65–75过热阈值的敏感性结果。",
@@ -904,7 +904,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -941,7 +941,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -958,9 +958,9 @@
         "model_id": "gpt4o_mini",
         "region": "overseas",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -998,9 +998,9 @@
         "model_id": "deepseek_v3",
         "region": "domestic",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1038,9 +1038,9 @@
         "model_id": "llama4",
         "region": "overseas",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1097,7 +1097,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1135,7 +1135,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1173,7 +1173,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1190,9 +1190,9 @@
         "model_id": "glm4",
         "region": "domestic",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1251,7 +1251,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1268,9 +1268,9 @@
         "model_id": "deepseek_r1",
         "region": "domestic",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1329,7 +1329,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1366,7 +1366,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1404,7 +1404,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1442,7 +1442,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1480,7 +1480,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1497,9 +1497,9 @@
         "model_id": "glm53_prime",
         "region": "domestic",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1556,7 +1556,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1573,9 +1573,9 @@
         "model_id": "grok4",
         "region": "overseas",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1633,7 +1633,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1670,7 +1670,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1707,7 +1707,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1724,9 +1724,9 @@
         "model_id": "gpt4o",
         "region": "overseas",
         "tier": "aggregator_route",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:12+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
         "source_tier": 3,
@@ -1785,7 +1785,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1823,7 +1823,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1861,7 +1861,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -1898,7 +1898,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1935,7 +1935,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 79
+          "age_days": 80
         }
       },
       {
@@ -1973,7 +1973,7 @@
         "change_pct": 0.0,
         "freshness": {
           "status": "very_stale",
-          "age_days": 78
+          "age_days": 79
         }
       },
       {
@@ -2010,7 +2010,7 @@
         "change_pct": null,
         "freshness": {
           "status": "very_stale",
-          "age_days": 146
+          "age_days": 147
         }
       },
       {
@@ -2047,7 +2047,7 @@
         "change_pct": null,
         "freshness": {
           "status": "very_stale",
-          "age_days": 146
+          "age_days": 147
         }
       }
     ],
@@ -2149,9 +2149,9 @@
         "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
         "provider_model_id": "deepseek/deepseek-v4.1-flash-1214",
         "released_at": "2026-12-14",
-        "input_per_m": 0.034,
-        "output_per_m": 0.46,
-        "cached_input_per_m": 0.009,
+        "input_per_m": 0.3,
+        "output_per_m": 1.2,
+        "cached_input_per_m": 0.006,
         "context_window_k": 1048.6,
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
@@ -2254,9 +2254,9 @@
         "name": "MoonshotAI: Kimi K3.1 Pro",
         "provider_model_id": "moonshotai/kimi-k3.1-pro",
         "released_at": "2026-10-23",
-        "input_per_m": 0.2298,
-        "output_per_m": 8.991,
-        "cached_input_per_m": 0.17205,
+        "input_per_m": 1.41,
+        "output_per_m": 7.087,
+        "cached_input_per_m": 0.141,
         "context_window_k": 1048.6,
         "source_name": "OpenRouter public model catalog",
         "source_url": "https://openrouter.ai/api/v1/models",
@@ -2325,7 +2325,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 258
+          "age_days": 259
         }
       },
       {
@@ -2354,7 +2354,7 @@
         "company_name": "xAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 350
+          "age_days": 351
         }
       },
       {
@@ -2382,7 +2382,7 @@
         "company_name": "阿里通义千问",
         "freshness": {
           "status": "very_stale",
-          "age_days": 297
+          "age_days": 298
         }
       },
       {
@@ -2410,7 +2410,7 @@
         "company_name": "阿里通义千问",
         "freshness": {
           "status": "very_stale",
-          "age_days": 957
+          "age_days": 958
         }
       },
       {
@@ -2438,7 +2438,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 266
+          "age_days": 267
         }
       },
       {
@@ -2466,7 +2466,7 @@
         "company_name": "Anthropic",
         "freshness": {
           "status": "very_stale",
-          "age_days": 313
+          "age_days": 314
         }
       },
       {
@@ -2494,7 +2494,7 @@
         "company_name": "Anthropic",
         "freshness": {
           "status": "very_stale",
-          "age_days": 313
+          "age_days": 314
         }
       },
       {
@@ -2523,7 +2523,7 @@
         "company_name": "Mistral AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 105
+          "age_days": 106
         }
       },
       {
@@ -2551,7 +2551,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 266
+          "age_days": 267
         }
       },
       {
@@ -2579,7 +2579,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 84
+          "age_days": 85
         }
       },
       {
@@ -2608,7 +2608,7 @@
         "company_name": "百度文心",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -2636,7 +2636,7 @@
         "company_name": "Anthropic",
         "freshness": {
           "status": "very_stale",
-          "age_days": 313
+          "age_days": 314
         }
       },
       {
@@ -2664,7 +2664,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 266
+          "age_days": 267
         }
       },
       {
@@ -2693,7 +2693,7 @@
         "company_name": "Mistral AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 105
+          "age_days": 106
         }
       },
       {
@@ -2721,7 +2721,7 @@
         "company_name": "xAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 350
+          "age_days": 351
         }
       },
       {
@@ -2749,7 +2749,7 @@
         "company_name": "Anthropic",
         "freshness": {
           "status": "very_stale",
-          "age_days": 313
+          "age_days": 314
         }
       },
       {
@@ -2777,7 +2777,7 @@
         "company_name": "Mistral AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 105
+          "age_days": 106
         }
       },
       {
@@ -2805,7 +2805,7 @@
         "company_name": "MiniMax（稀宇科技）",
         "freshness": {
           "status": "very_stale",
-          "age_days": 175
+          "age_days": 176
         }
       },
       {
@@ -2833,7 +2833,7 @@
         "company_name": "OpenAI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 258
+          "age_days": 259
         }
       },
       {
@@ -2861,7 +2861,7 @@
         "company_name": "字节豆包",
         "freshness": {
           "status": "very_stale",
-          "age_days": 311
+          "age_days": 312
         }
       }
     ],
@@ -3075,9 +3075,9 @@
         "vram_gb": 288,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3109,9 +3109,9 @@
         "vram_gb": 180,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3143,9 +3143,9 @@
         "vram_gb": 141,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3177,9 +3177,9 @@
         "vram_gb": 96,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3211,9 +3211,9 @@
         "vram_gb": 94,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3245,9 +3245,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3279,9 +3279,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3313,9 +3313,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3347,9 +3347,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3381,9 +3381,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3415,9 +3415,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3449,9 +3449,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3483,9 +3483,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3517,9 +3517,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3551,9 +3551,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3585,9 +3585,9 @@
         "vram_gb": 32,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3619,9 +3619,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3653,9 +3653,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3687,9 +3687,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3721,9 +3721,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3755,9 +3755,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "RunPod GPU Pricing",
         "source_url": "https://www.runpod.io/pricing",
         "source_tier": 1,
@@ -3789,9 +3789,9 @@
         "vram_gb": 180,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3822,9 +3822,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3855,9 +3855,9 @@
         "vram_gb": 80,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3888,9 +3888,9 @@
         "vram_gb": 96,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3921,9 +3921,9 @@
         "vram_gb": 40,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3954,9 +3954,9 @@
         "vram_gb": 40,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -3987,9 +3987,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -4020,9 +4020,9 @@
         "vram_gb": 48,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -4053,9 +4053,9 @@
         "vram_gb": 16,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -4086,9 +4086,9 @@
         "vram_gb": 24,
         "price_type": "on_demand_displayed_min",
         "region": "global",
-        "period": "2026-12-22",
-        "as_of_date": "2026-12-22",
-        "collected_at": "2026-12-22T15:15:13+08:00",
+        "period": "2026-12-23",
+        "as_of_date": "2026-12-23",
+        "collected_at": "2026-12-23T14:50:10+08:00",
         "source_name": "Lambda Cloud On-Demand GPU Pricing",
         "source_url": "https://lambda.ai/instances",
         "source_tier": 1,
@@ -4133,7 +4133,7 @@
         "company_name": "Microsoft AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 540
+          "age_days": 541
         }
       },
       {
@@ -4161,7 +4161,7 @@
         "company_name": "Microsoft AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 905
+          "age_days": 906
         }
       },
       {
@@ -4189,7 +4189,7 @@
         "company_name": "Meta AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -4217,7 +4217,7 @@
         "company_name": "Meta AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 721
+          "age_days": 722
         }
       },
       {
@@ -4245,7 +4245,7 @@
         "company_name": "Google DeepMind",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -4273,7 +4273,7 @@
         "company_name": "Google DeepMind",
         "freshness": {
           "status": "very_stale",
-          "age_days": 721
+          "age_days": 722
         }
       },
       {
@@ -4302,7 +4302,7 @@
         "company_name": "Amazon AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -4331,7 +4331,7 @@
         "company_name": "Amazon AI",
         "freshness": {
           "status": "very_stale",
-          "age_days": 721
+          "age_days": 722
         }
       }
     ],
@@ -4365,7 +4365,7 @@
         "company_name": "台积电",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -4394,7 +4394,7 @@
         "company_name": "英伟达",
         "freshness": {
           "status": "very_stale",
-          "age_days": 331
+          "age_days": 332
         }
       },
       {
@@ -4423,7 +4423,7 @@
         "company_name": "英伟达",
         "freshness": {
           "status": "very_stale",
-          "age_days": 695
+          "age_days": 696
         }
       },
       {
@@ -4453,7 +4453,7 @@
         "company_name": "美光科技",
         "freshness": {
           "status": "very_stale",
-          "age_days": 110
+          "age_days": 111
         }
       },
       {
@@ -4482,7 +4482,7 @@
         "company_name": "英特尔",
         "freshness": {
           "status": "very_stale",
-          "age_days": 360
+          "age_days": 361
         }
       },
       {
@@ -4511,7 +4511,7 @@
         "company_name": "博通",
         "freshness": {
           "status": "very_stale",
-          "age_days": 415
+          "age_days": 416
         }
       },
       {
@@ -4540,7 +4540,7 @@
         "company_name": "博通",
         "freshness": {
           "status": "very_stale",
-          "age_days": 779
+          "age_days": 780
         }
       },
       {
@@ -4569,7 +4569,7 @@
         "company_name": "ASML",
         "freshness": {
           "status": "very_stale",
-          "age_days": 356
+          "age_days": 357
         }
       },
       {
@@ -4598,7 +4598,7 @@
         "company_name": "AMD",
         "freshness": {
           "status": "very_stale",
-          "age_days": 360
+          "age_days": 361
         }
       },
       {
@@ -4627,7 +4627,7 @@
         "company_name": "AMD",
         "freshness": {
           "status": "very_stale",
-          "age_days": 724
+          "age_days": 725
         }
       }
     ],
@@ -4741,22 +4741,22 @@
       ]
     },
     "market": {
-      "generated_at": "2026-12-22T15:15:15+08:00",
+      "generated_at": "2026-12-23T14:50:14+08:00",
       "records": [
         {
           "symbol": "002230.SZ",
           "name": "科大讯飞",
           "role": "AI模型/应用",
-          "close": 36.93000030517578,
+          "close": 35.939998626708984,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": 4.77,
-          "return_1m_pct": 7.04,
-          "return_3m_pct": -5.6,
-          "return_1y_pct": -24.53,
-          "return_ytd_pct": -31.25,
-          "drawdown_52w_pct": -41.89,
-          "volatility_1y_pct": 33.4,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": 1.61,
+          "return_1m_pct": 1.27,
+          "return_3m_pct": -7.18,
+          "return_1y_pct": -25.91,
+          "return_ytd_pct": -33.09,
+          "drawdown_52w_pct": -43.45,
+          "volatility_1y_pct": 33.5,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/002230.SZ?range=2y&interval=1d&events=div%2Csplits",
           "source_tier": 3,
@@ -4768,16 +4768,16 @@
           "symbol": "159819.SZ",
           "name": "AI智能ETF",
           "role": "A股AI主题ETF代理",
-          "close": 1.3380000591278076,
+          "close": 1.2990000247955322,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": -1.76,
-          "return_1m_pct": 7.82,
-          "return_3m_pct": -26.04,
-          "return_1y_pct": -11.39,
-          "return_ytd_pct": -15.32,
-          "drawdown_52w_pct": -40.05,
-          "volatility_1y_pct": 44.1,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": -6.55,
+          "return_1m_pct": 2.12,
+          "return_3m_pct": -27.63,
+          "return_1y_pct": -14.03,
+          "return_ytd_pct": -17.78,
+          "drawdown_52w_pct": -41.8,
+          "volatility_1y_pct": 44.4,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/159819.SZ?range=2y&interval=1d&events=div%2Csplits",
           "source_tier": 3,
@@ -4789,15 +4789,15 @@
           "symbol": "300474.SZ",
           "name": "景嘉微",
           "role": "国产GPU",
-          "close": 44.400001525878906,
+          "close": 43.880001068115234,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": 0.63,
-          "return_1m_pct": -2.42,
-          "return_3m_pct": -15.8,
-          "return_1y_pct": -41.22,
-          "return_ytd_pct": -40.0,
-          "drawdown_52w_pct": -44.04,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": -1.26,
+          "return_1m_pct": -3.56,
+          "return_3m_pct": -17.64,
+          "return_1y_pct": -41.02,
+          "return_ytd_pct": -40.7,
+          "drawdown_52w_pct": -44.69,
           "volatility_1y_pct": 44.5,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/300474.SZ?range=2y&interval=1d&events=div%2Csplits",
@@ -4810,15 +4810,15 @@
           "symbol": "603019.SS",
           "name": "中科曙光",
           "role": "AI服务器/算力",
-          "close": 78.2699966430664,
+          "close": 77.94000244140625,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": -3.92,
-          "return_1m_pct": 7.09,
-          "return_3m_pct": -7.56,
-          "return_1y_pct": -10.02,
-          "return_ytd_pct": -10.4,
-          "drawdown_52w_pct": -27.19,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": -4.19,
+          "return_1m_pct": 4.37,
+          "return_3m_pct": -6.66,
+          "return_1y_pct": -10.63,
+          "return_ytd_pct": -10.77,
+          "drawdown_52w_pct": -27.5,
           "volatility_1y_pct": 48.7,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/603019.SS?range=2y&interval=1d&events=div%2Csplits",
@@ -4831,15 +4831,15 @@
           "symbol": "688041.SS",
           "name": "海光信息",
           "role": "国产CPU/GPU",
-          "close": 181.1199951171875,
+          "close": 181.58999633789062,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": -7.37,
-          "return_1m_pct": 10.27,
-          "return_3m_pct": -29.25,
-          "return_1y_pct": -15.76,
-          "return_ytd_pct": -19.79,
-          "drawdown_52w_pct": -51.09,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": -5.73,
+          "return_1m_pct": 10.73,
+          "return_3m_pct": -27.84,
+          "return_1y_pct": -17.21,
+          "return_ytd_pct": -19.59,
+          "drawdown_52w_pct": -50.96,
           "volatility_1y_pct": 63.2,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/688041.SS?range=2y&interval=1d&events=div%2Csplits",
@@ -4852,16 +4852,16 @@
           "symbol": "688111.SS",
           "name": "金山办公",
           "role": "AI应用",
-          "close": 217.64999389648438,
+          "close": 211.16000366210938,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": 3.86,
-          "return_1m_pct": -1.79,
-          "return_3m_pct": -5.91,
-          "return_1y_pct": -27.89,
-          "return_ytd_pct": -33.05,
-          "drawdown_52w_pct": -42.39,
-          "volatility_1y_pct": 44.3,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": 0.79,
+          "return_1m_pct": -4.9,
+          "return_3m_pct": -6.81,
+          "return_1y_pct": -29.91,
+          "return_ytd_pct": -35.05,
+          "drawdown_52w_pct": -44.11,
+          "volatility_1y_pct": 44.4,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/688111.SS?range=2y&interval=1d&events=div%2Csplits",
           "source_tier": 3,
@@ -4873,15 +4873,15 @@
           "symbol": "688256.SS",
           "name": "寒武纪",
           "role": "国产AI芯片",
-          "close": 900.0,
+          "close": 893.2000122070312,
           "currency": "CNY",
-          "as_of_date": "2026-12-22",
-          "return_1w_pct": -8.72,
-          "return_1m_pct": -2.17,
-          "return_3m_pct": -19.71,
-          "return_1y_pct": 4.46,
-          "return_ytd_pct": -3.45,
-          "drawdown_52w_pct": -43.59,
+          "as_of_date": "2026-12-23",
+          "return_1w_pct": -5.93,
+          "return_1m_pct": -2.36,
+          "return_3m_pct": -19.03,
+          "return_1y_pct": -0.31,
+          "return_ytd_pct": -4.18,
+          "drawdown_52w_pct": -44.02,
           "volatility_1y_pct": 70.0,
           "source_name": "Yahoo Finance chart snapshot",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/688256.SS?range=2y&interval=1d&events=div%2Csplits",
@@ -4897,10 +4897,10 @@
           "close": 504.94000244140625,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 21.44,
-          "return_1m_pct": 18.98,
-          "return_3m_pct": -19.05,
-          "return_1y_pct": 134.91,
+          "return_1w_pct": 11.11,
+          "return_1m_pct": 11.35,
+          "return_3m_pct": -17.84,
+          "return_1y_pct": 134.97,
           "return_ytd_pct": 125.95,
           "drawdown_52w_pct": -22.25,
           "volatility_1y_pct": 78.1,
@@ -4918,10 +4918,10 @@
           "close": 269.6199951171875,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 7.47,
-          "return_1m_pct": 9.24,
-          "return_3m_pct": 5.74,
-          "return_1y_pct": 18.03,
+          "return_1w_pct": 7.72,
+          "return_1m_pct": 5.57,
+          "return_3m_pct": 8.16,
+          "return_1y_pct": 16.15,
           "return_ytd_pct": 19.04,
           "drawdown_52w_pct": -5.07,
           "volatility_1y_pct": 35.0,
@@ -4939,10 +4939,10 @@
           "close": 1408.56005859375,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 10.74,
-          "return_1m_pct": 11.24,
-          "return_3m_pct": -19.31,
-          "return_1y_pct": 34.08,
+          "return_1w_pct": 5.95,
+          "return_1m_pct": 1.79,
+          "return_3m_pct": -19.16,
+          "return_1y_pct": 33.47,
           "return_ytd_pct": 21.78,
           "drawdown_52w_pct": -29.01,
           "volatility_1y_pct": 50.6,
@@ -4960,10 +4960,10 @@
           "close": 399.7900085449219,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 14.45,
-          "return_1m_pct": 31.58,
-          "return_3m_pct": 9.87,
-          "return_1y_pct": 17.95,
+          "return_1w_pct": 11.05,
+          "return_1m_pct": 27.74,
+          "return_3m_pct": 12.83,
+          "return_1y_pct": 15.29,
           "return_ytd_pct": 15.85,
           "drawdown_52w_pct": -16.55,
           "volatility_1y_pct": 49.6,
@@ -4981,10 +4981,10 @@
           "close": 290.1600036621094,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 10.51,
-          "return_1m_pct": 9.46,
-          "return_3m_pct": -17.31,
-          "return_1y_pct": -6.08,
+          "return_1w_pct": 9.08,
+          "return_1m_pct": 2.94,
+          "return_3m_pct": -14.04,
+          "return_1y_pct": -7.44,
           "return_ytd_pct": -7.68,
           "drawdown_52w_pct": -27.79,
           "volatility_1y_pct": 34.9,
@@ -5002,10 +5002,10 @@
           "close": 722.489990234375,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 9.85,
-          "return_1m_pct": 28.92,
-          "return_3m_pct": -1.84,
-          "return_1y_pct": 9.58,
+          "return_1w_pct": 6.58,
+          "return_1m_pct": 20.99,
+          "return_3m_pct": -2.83,
+          "return_1y_pct": 9.02,
           "return_ytd_pct": 11.45,
           "drawdown_52w_pct": -7.01,
           "volatility_1y_pct": 43.5,
@@ -5023,10 +5023,10 @@
           "close": 174.89999389648438,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 17.26,
-          "return_1m_pct": 43.03,
-          "return_3m_pct": -33.32,
-          "return_1y_pct": 106.6,
+          "return_1w_pct": 9.9,
+          "return_1m_pct": 20.84,
+          "return_3m_pct": -32.95,
+          "return_1y_pct": 99.81,
           "return_ytd_pct": 95.99,
           "drawdown_52w_pct": -44.7,
           "volatility_1y_pct": 89.1,
@@ -5045,9 +5045,9 @@
           "currency": "USD",
           "as_of_date": "2026-12-21",
           "return_1w_pct": 8.64,
-          "return_1m_pct": -5.32,
-          "return_3m_pct": -7.7,
-          "return_1y_pct": -4.61,
+          "return_1m_pct": -6.85,
+          "return_3m_pct": -8.18,
+          "return_1y_pct": -4.99,
           "return_ytd_pct": -2.19,
           "drawdown_52w_pct": -17.3,
           "volatility_1y_pct": 35.2,
@@ -5065,10 +5065,10 @@
           "close": 141.44000244140625,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 18.64,
-          "return_1m_pct": 12.85,
-          "return_3m_pct": -38.1,
-          "return_1y_pct": -22.7,
+          "return_1w_pct": 14.73,
+          "return_1m_pct": -14.17,
+          "return_3m_pct": -37.18,
+          "return_1y_pct": -24.95,
           "return_ytd_pct": -24.81,
           "drawdown_52w_pct": -40.78,
           "volatility_1y_pct": 54.8,
@@ -5086,10 +5086,10 @@
           "close": 26.450000762939453,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 25.41,
-          "return_1m_pct": 22.17,
-          "return_3m_pct": -36.33,
-          "return_1y_pct": -14.87,
+          "return_1w_pct": 14.8,
+          "return_1m_pct": 7.83,
+          "return_3m_pct": -36.17,
+          "return_1y_pct": -14.01,
           "return_ytd_pct": -14.57,
           "drawdown_52w_pct": -47.28,
           "volatility_1y_pct": 96.7,
@@ -5107,10 +5107,10 @@
           "close": 79.69000244140625,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 14.56,
-          "return_1m_pct": 20.46,
-          "return_3m_pct": -20.08,
-          "return_1y_pct": 42.27,
+          "return_1w_pct": 8.19,
+          "return_1m_pct": 5.74,
+          "return_3m_pct": -19.12,
+          "return_1y_pct": 41.47,
           "return_ytd_pct": 37.95,
           "drawdown_52w_pct": -30.63,
           "volatility_1y_pct": 54.0,
@@ -5128,10 +5128,10 @@
           "close": 358.0400085449219,
           "currency": "USD",
           "as_of_date": "2026-12-21",
-          "return_1w_pct": 12.8,
-          "return_1m_pct": 12.69,
-          "return_3m_pct": -20.54,
-          "return_1y_pct": 23.42,
+          "return_1w_pct": 7.39,
+          "return_1m_pct": -1.22,
+          "return_3m_pct": -19.57,
+          "return_1y_pct": 21.9,
           "return_ytd_pct": 13.26,
           "drawdown_52w_pct": -26.07,
           "volatility_1y_pct": 47.2,
@@ -69962,10 +69962,10 @@
       {
         "date": "2026-12-22",
         "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
-        "value": 2.244,
-        "blended_cost_usd": 2.244,
-        "input_per_m": 1.32,
-        "output_per_m": 3.96,
+        "value": 1.122,
+        "blended_cost_usd": 1.122,
+        "input_per_m": 0.66,
+        "output_per_m": 1.98,
         "currency": "USD",
         "event_type": "archived_price_interval",
         "provider_model_id": "deepseek/deepseek-v4-pro-0813",
@@ -70252,130 +70252,494 @@
         "source_tier": 3,
         "evidence_status": "aggregator_snapshot",
         "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::alibaba::qwen38_max_prime::market_route",
+        "value": 6.8,
+        "blended_cost_usd": 6.8,
+        "input_per_m": 4.0,
+        "output_per_m": 12.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "qwen/qwen3.8-max-prime",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::amazon::amazon_nova_pro::market_route",
+        "value": 1.64,
+        "blended_cost_usd": 1.64,
+        "input_per_m": 0.8,
+        "output_per_m": 3.2,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "amazon/nova-pro-v1",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_opus4::market_route",
+        "value": 12.0,
+        "blended_cost_usd": 12.0,
+        "input_per_m": 5.0,
+        "output_per_m": 25.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "anthropic/claude-opus-4.8",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_opus55::market_route",
+        "value": 9.6,
+        "blended_cost_usd": 9.6,
+        "input_per_m": 4.0,
+        "output_per_m": 20.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "anthropic/claude-opus-5.5",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_opus55::standard",
+        "value": 9.6,
+        "currency": "USD",
+        "blended_cost_usd": 9.6,
+        "event_type": "official_price_interval",
+        "source_name": "Claude Opus 5.5 model page",
+        "source_url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_sonnet4::market_route",
+        "value": 7.2,
+        "blended_cost_usd": 7.2,
+        "input_per_m": 3.0,
+        "output_per_m": 15.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "anthropic/claude-sonnet-4.6",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_sonnet55::market_route",
+        "value": 4.8,
+        "blended_cost_usd": 4.8,
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "anthropic/claude-sonnet-5.5",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::anthropic::claude_sonnet55::standard",
+        "value": 4.8,
+        "currency": "USD",
+        "blended_cost_usd": 4.8,
+        "event_type": "official_price_interval",
+        "source_name": "Claude Sonnet 5.5 model page",
+        "source_url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::cohere::command_r_plus::market_route",
+        "value": 5.125,
+        "blended_cost_usd": 5.125,
+        "input_per_m": 2.5,
+        "output_per_m": 10.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "cohere/command-r-plus-08-2024",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_r1::market_route",
+        "value": 1.0775,
+        "currency": "USD",
+        "blended_cost_usd": 1.0775,
+        "provider_model_id": "deepseek/deepseek-r1-0528",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_v3::market_route",
+        "value": 0.495,
+        "currency": "USD",
+        "blended_cost_usd": 0.495,
+        "provider_model_id": "deepseek/deepseek-chat-v3.1",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::market_route",
+        "value": 0.291,
+        "blended_cost_usd": 0.291,
+        "input_per_m": 0.13,
+        "output_per_m": 0.59,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "deepseek/deepseek-v4.1-flash",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_v4_flash::standard",
+        "value": 0.189,
+        "currency": "USD",
+        "blended_cost_usd": 0.189,
+        "event_type": "official_price_interval",
+        "source_name": "DeepSeek API Docs",
+        "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::market_route",
+        "value": 2.244,
+        "blended_cost_usd": 2.244,
+        "input_per_m": 1.32,
+        "output_per_m": 3.96,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "deepseek/deepseek-v4-pro-0813",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::deepseek::deepseek_v4_pro::standard",
+        "value": 0.58725,
+        "currency": "USD",
+        "blended_cost_usd": 0.58725,
+        "event_type": "official_price_interval",
+        "source_name": "DeepSeek API Docs",
+        "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::google::gemini38_flash::market_route",
+        "value": 1.98,
+        "blended_cost_usd": 1.98,
+        "input_per_m": 0.825,
+        "output_per_m": 4.125,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "google/gemini-3.8-flash",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::google::gemini38_flash::standard",
+        "value": 1.8,
+        "currency": "USD",
+        "blended_cost_usd": 1.8,
+        "event_type": "official_price_interval",
+        "source_name": "Gemini API release notes",
+        "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::meta::llama4::market_route",
+        "value": 0.5775,
+        "currency": "USD",
+        "blended_cost_usd": 0.5775,
+        "provider_model_id": "meta-llama/llama-4-maverick",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::mistral::mistral_large::market_route",
+        "value": 0.85,
+        "blended_cost_usd": 0.85,
+        "input_per_m": 0.5,
+        "output_per_m": 1.5,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "mistralai/mistral-large-2512",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::moonshot::kimi_k2::market_route",
+        "value": 1.616,
+        "blended_cost_usd": 1.616,
+        "input_per_m": 0.65,
+        "output_per_m": 3.41,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "moonshotai/kimi-k2.6",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::moonshot::kimi_k3::market_route",
+        "value": 5.6898,
+        "blended_cost_usd": 5.6898,
+        "input_per_m": 0.192,
+        "output_per_m": 15.9,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "moonshotai/kimi-k3",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt4o::market_route",
+        "value": 5.125,
+        "currency": "USD",
+        "blended_cost_usd": 5.125,
+        "provider_model_id": "openai/gpt-4o",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt4o_mini::market_route",
+        "value": 0.3075,
+        "currency": "USD",
+        "blended_cost_usd": 0.3075,
+        "provider_model_id": "openai/gpt-4o-mini",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt61_sol::market_route",
+        "value": 4.8,
+        "blended_cost_usd": 4.8,
+        "input_per_m": 2.0,
+        "output_per_m": 10.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "openai/gpt-6.1-sol",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt61_sol::standard",
+        "value": 4.8,
+        "currency": "USD",
+        "blended_cost_usd": 4.8,
+        "event_type": "official_price_interval",
+        "source_name": "OpenAI API Changelog",
+        "source_url": "https://developers.openai.com/api/docs/changelog",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt6_astra::market_route",
+        "value": 24.0,
+        "blended_cost_usd": 24.0,
+        "input_per_m": 10.0,
+        "output_per_m": 50.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "openai/gpt-6-astra",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt6_astra::standard",
+        "value": 24.0,
+        "currency": "USD",
+        "blended_cost_usd": 24.0,
+        "event_type": "official_price_interval",
+        "source_name": "OpenAI API Changelog",
+        "source_url": "https://developers.openai.com/api/docs/changelog",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt6_luna::market_route",
+        "value": 0.24,
+        "blended_cost_usd": 0.24,
+        "input_per_m": 0.1,
+        "output_per_m": 0.5,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "openai/gpt-6-luna",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::openai::gpt6_luna::standard",
+        "value": 0.24,
+        "currency": "USD",
+        "blended_cost_usd": 0.24,
+        "event_type": "official_price_interval",
+        "source_name": "OpenAI API Changelog",
+        "source_url": "https://developers.openai.com/api/docs/changelog",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::xai::grok47::market_route",
+        "value": 3.4,
+        "blended_cost_usd": 3.4,
+        "input_per_m": 2.0,
+        "output_per_m": 6.0,
+        "currency": "USD",
+        "event_type": "archived_price_interval",
+        "provider_model_id": "x-ai/grok-4.7",
+        "source_name": "OpenRouter daily price-change archive",
+        "source_url": "https://raw.githubusercontent.com/sophie-nguyenthuthuy/llm-pricing-history/master/data/history.csv",
+        "source_tier": 3,
+        "evidence_status": "public_price_archive",
+        "note": "由每日公开价格变更日志重建；无变更日延续最近一次已观测价格。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::xai::grok47::standard",
+        "value": 3.4,
+        "currency": "USD",
+        "blended_cost_usd": 3.4,
+        "event_type": "official_price_interval",
+        "source_name": "Introducing Grok 4.7",
+        "source_url": "https://x.ai/news/grok-4-7",
+        "evidence_status": "official_pricing",
+        "note": "官方生效价格在下一次已核验调价前持续有效。"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::xai::grok4::market_route",
+        "value": 3.4,
+        "currency": "USD",
+        "blended_cost_usd": 3.4,
+        "provider_model_id": "x-ai/grok-4.7",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::zhipu::glm4::market_route",
+        "value": 0.8725,
+        "currency": "USD",
+        "blended_cost_usd": 0.8725,
+        "provider_model_id": "z-ai/glm-4.7",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "token_blended_cost::zhipu::glm53_prime::market_route",
+        "value": 2.94,
+        "currency": "USD",
+        "blended_cost_usd": 2.94,
+        "provider_model_id": "z-ai/glm-5.3-prime",
+        "source_name": "OpenRouter public model catalog",
+        "source_url": "https://openrouter.ai/api/v1/models",
+        "source_tier": 3,
+        "evidence_status": "aggregator_snapshot",
+        "event_type": "daily_snapshot"
       }
     ],
     "business": [
       {
-        "date": "2026-11-25",
-        "metric_id": "user_count::openai",
-        "value": 900000000,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "user_count::xai",
-        "value": 600000000,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "user_count::alibaba",
-        "value": 300000000,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "enterprise_customers::alibaba",
-        "value": 90000,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "valuation::openai",
-        "value": 852.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "high_value_customers::anthropic",
-        "value": 500,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "valuation::anthropic",
-        "value": 380.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "enterprise_customers::mistral",
-        "value": 125,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "funding::openai",
-        "value": 122.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "arr::openai",
-        "value": 70.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "revenue::baidu",
-        "value": 40.0,
-        "unit": "CNY_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "funding::anthropic",
-        "value": 30.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "revenue_run_rate::openai",
-        "value": 24.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "valuation::mistral",
-        "value": 21.0,
-        "unit": "EUR_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "funding::xai",
-        "value": 20.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "arr::anthropic",
-        "value": 14.0,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "funding::mistral",
-        "value": 3.0,
-        "unit": "EUR_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "revenue::minimax",
-        "value": 0.1166,
-        "unit": "USD_billion"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "enterprise_customers::openai",
-        "value": null,
-        "unit": "count"
-      },
-      {
-        "date": "2026-11-25",
-        "metric_id": "user_count::bytedance",
-        "value": null,
-        "unit": "count"
-      },
-      {
         "date": "2026-11-26",
         "metric_id": "user_count::openai",
         "value": 900000000,
@@ -73251,6 +73615,126 @@
       },
       {
         "date": "2026-12-22",
+        "metric_id": "user_count::bytedance",
+        "value": null,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "user_count::openai",
+        "value": 900000000,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "user_count::xai",
+        "value": 600000000,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "user_count::alibaba",
+        "value": 300000000,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "enterprise_customers::alibaba",
+        "value": 90000,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "valuation::openai",
+        "value": 852.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "high_value_customers::anthropic",
+        "value": 500,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "valuation::anthropic",
+        "value": 380.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "enterprise_customers::mistral",
+        "value": 125,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "funding::openai",
+        "value": 122.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "arr::openai",
+        "value": 70.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "revenue::baidu",
+        "value": 40.0,
+        "unit": "CNY_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "funding::anthropic",
+        "value": 30.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "revenue_run_rate::openai",
+        "value": 24.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "valuation::mistral",
+        "value": 21.0,
+        "unit": "EUR_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "funding::xai",
+        "value": 20.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "arr::anthropic",
+        "value": 14.0,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "funding::mistral",
+        "value": 3.0,
+        "unit": "EUR_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "revenue::minimax",
+        "value": 0.1166,
+        "unit": "USD_billion"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "enterprise_customers::openai",
+        "value": null,
+        "unit": "count"
+      },
+      {
+        "date": "2026-12-23",
         "metric_id": "user_count::bytedance",
         "value": null,
         "unit": "count"
@@ -73258,161 +73742,6 @@
     ],
     "gpu_pricing": [
       {
-        "date": "2026-12-04",
-        "metric_id": "gpu_rental_hourly::lambda::a10::ondemand_min",
-        "value": 1.29
-      },
-      {
-        "date": "2026-12-04",
-        "metric_id": "gpu_rental_hourly::lambda::a6000::ondemand_min",
-        "value": 1.09
-      },
-      {
-        "date": "2026-12-04",
-        "metric_id": "gpu_rental_hourly::lambda::tesla_v100::ondemand_min",
-        "value": 0.79
-      },
-      {
-        "date": "2026-12-04",
-        "metric_id": "gpu_rental_hourly::lambda::quadro_rtx_6000::ondemand_min",
-        "value": 0.69
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::b200_sxm6::ondemand_min",
-        "value": 7.79
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::h100_sxm::ondemand_min",
-        "value": 4.69
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::h100_pcie::ondemand_min",
-        "value": 3.79
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::gh200::ondemand_min",
-        "value": 2.59
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::a100_sxm::ondemand_min",
-        "value": 1.99
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::a100_pcie::ondemand_min",
-        "value": 1.99
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::a10::ondemand_min",
-        "value": 1.29
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::a6000::ondemand_min",
-        "value": 1.09
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::tesla_v100::ondemand_min",
-        "value": 0.79
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::lambda::quadro_rtx_6000::ondemand_min",
-        "value": 0.69
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::b300::ondemand_min",
-        "value": 9.29
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::b200::ondemand_min",
-        "value": 8.99
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::h200::ondemand_min",
-        "value": 5.29
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::rtx_pro_6000::ondemand_min",
-        "value": 2.69
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::h100_nvl::ondemand_min",
-        "value": 3.19
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::h100_pcie::ondemand_min",
-        "value": 2.89
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::h100_sxm::ondemand_min",
-        "value": 4.39
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::a100_pcie::ondemand_min",
-        "value": 2.09
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::a100_sxm::ondemand_min",
-        "value": 2.19
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::pro_6000_mig_48gb::ondemand_min",
-        "value": 1.39
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::l40s::ondemand_min",
-        "value": 1.09
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::rtx_6000_ada::ondemand_min",
-        "value": 1.09
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::a40::ondemand_min",
-        "value": 0.59
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::l40::ondemand_min",
-        "value": 0.82
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::rtx_a6000::ondemand_min",
-        "value": 0.69
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::rtx_5090::ondemand_min",
-        "value": 1.39
-      },
-      {
-        "date": "2026-12-05",
-        "metric_id": "gpu_rental_hourly::runpod::l4::ondemand_min",
-        "value": 0.69
-      },
-      {
         "date": "2026-12-05",
         "metric_id": "gpu_rental_hourly::runpod::pro_6000_mig_24gb::ondemand_min",
         "value": 0.69
@@ -75754,6 +76083,161 @@
       },
       {
         "date": "2026-12-22",
+        "metric_id": "gpu_rental_hourly::lambda::quadro_rtx_6000::ondemand_min",
+        "value": 0.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::b300::ondemand_min",
+        "value": 9.29
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::b200::ondemand_min",
+        "value": 8.99
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::h200::ondemand_min",
+        "value": 5.29
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_pro_6000::ondemand_min",
+        "value": 2.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::h100_nvl::ondemand_min",
+        "value": 3.19
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::h100_pcie::ondemand_min",
+        "value": 2.89
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::h100_sxm::ondemand_min",
+        "value": 4.39
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::a100_pcie::ondemand_min",
+        "value": 2.09
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::a100_sxm::ondemand_min",
+        "value": 2.19
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::pro_6000_mig_48gb::ondemand_min",
+        "value": 1.39
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::l40s::ondemand_min",
+        "value": 1.09
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_6000_ada::ondemand_min",
+        "value": 1.09
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::a40::ondemand_min",
+        "value": 0.59
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::l40::ondemand_min",
+        "value": 0.82
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_a6000::ondemand_min",
+        "value": 0.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_5090::ondemand_min",
+        "value": 1.39
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::l4::ondemand_min",
+        "value": 0.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::pro_6000_mig_24gb::ondemand_min",
+        "value": 0.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_3090::ondemand_min",
+        "value": 0.5
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_4090::ondemand_min",
+        "value": 0.89
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::runpod::rtx_a5000::ondemand_min",
+        "value": 0.27
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::b200_sxm6::ondemand_min",
+        "value": 7.79
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::h100_sxm::ondemand_min",
+        "value": 4.69
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::h100_pcie::ondemand_min",
+        "value": 3.79
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::gh200::ondemand_min",
+        "value": 2.59
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::a100_sxm::ondemand_min",
+        "value": 1.99
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::a100_pcie::ondemand_min",
+        "value": 1.99
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::a10::ondemand_min",
+        "value": 1.29
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::a6000::ondemand_min",
+        "value": 1.09
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "gpu_rental_hourly::lambda::tesla_v100::ondemand_min",
+        "value": 0.79
+      },
+      {
+        "date": "2026-12-23",
         "metric_id": "gpu_rental_hourly::lambda::quadro_rtx_6000::ondemand_min",
         "value": 0.69
       }
@@ -139759,66 +140243,851 @@
             "description": "由至少两项可验证的边际恶化信号触发，不是产业发展强度的自然终点；缺失信号不按未触发处理。"
           }
         ]
+      },
+      {
+        "date": "2026-12-23",
+        "generated_at": "2026-12-23T14:50:16+08:00",
+        "stage_id": "commercialization",
+        "stage_label": "商业化兑现期",
+        "stage_description": "产业发展代理不低于55且价格动量/过热代理低于70。它表示技术、商业化和资本投入的综合证据较强，不等同于全行业已盈利。",
+        "industry_development_score": 75.2,
+        "risk_crowding_score": 35.0,
+        "risk_note": "仅为市场价格动量/过热代理：使用3个月动量、上涨广度与距52周高点；未接入Forward P/E、EV/EBITDA、ETF净申购或融资拥挤，不能称为完整市场拥挤度，也不能单独作为交易信号。",
+        "risk_components": {
+          "momentum": 27.7,
+          "breadth": 10.5,
+          "proximity_to_52w_high": 69.4
+        },
+        "risk_details": {
+          "score": 35.0,
+          "available_component_weight": 1.0,
+          "components": [
+            {
+              "id": "momentum",
+              "label": "3个月价格动量",
+              "score": 27.7,
+              "configured_weight": 0.4,
+              "raw_display": "中位收益 -17.8%",
+              "formula": "score = clip(50 + 1.25 × 观察池3个月收益率中位数, 0, 100)",
+              "sample_size": 19,
+              "sources": [
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/002230.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/159819.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/300474.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/603019.SS?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                }
+              ],
+              "note": "",
+              "minimum_sample_size": null,
+              "inclusion_status": "included",
+              "effective_weight": 0.4,
+              "contribution": 11.1,
+              "weight_amplification": 1.0
+            },
+            {
+              "id": "breadth",
+              "label": "上涨广度",
+              "score": 10.5,
+              "configured_weight": 0.3,
+              "raw_display": "2 / 19 个标的上涨",
+              "formula": "score = 3个月收益为正的标的数 ÷ 有效标的数 × 100",
+              "sample_size": 19,
+              "sources": [
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/002230.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/159819.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/300474.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/603019.SS?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                }
+              ],
+              "note": "",
+              "minimum_sample_size": null,
+              "inclusion_status": "included",
+              "effective_weight": 0.3,
+              "contribution": 3.1,
+              "weight_amplification": 1.0
+            },
+            {
+              "id": "proximity_to_52w_high",
+              "label": "距52周高点",
+              "score": 69.4,
+              "configured_weight": 0.3,
+              "raw_display": "距高点中位数 -30.6%",
+              "formula": "score = clip(100 + 距52周高点回撤中位数, 0, 100)",
+              "sample_size": 19,
+              "sources": [
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/002230.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/159819.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/300474.SZ?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                },
+                {
+                  "name": "Yahoo Finance chart snapshot",
+                  "url": "https://query1.finance.yahoo.com/v8/finance/chart/603019.SS?range=2y&interval=1d&events=div%2Csplits",
+                  "tier": 3
+                }
+              ],
+              "note": "",
+              "minimum_sample_size": null,
+              "inclusion_status": "included",
+              "effective_weight": 0.3,
+              "contribution": 20.8,
+              "weight_amplification": 1.0
+            }
+          ]
+        },
+        "factor_scores": {
+          "technology_maturity": {
+            "score": 67.1,
+            "weight": 0.3,
+            "available": true,
+            "available_component_weight": 1.0,
+            "components": [
+              {
+                "id": "token_price_decline",
+                "label": "90天Token成本变化",
+                "score": 49.5,
+                "configured_weight": 0.35,
+                "raw_display": "中位数 +0.0%；降价广度 1/29",
+                "formula": "score = 价格幅度分×70% + 价格竞争广度分×30%；幅度分=clip(50−2×变化中位数)，广度分=50+50×(降价数−涨价数)/样本数",
+                "sample_size": 29,
+                "sources": [
+                  {
+                    "name": "DeepSeek API Docs",
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+                    "tier": null
+                  },
+                  {
+                    "name": "OpenAI API Changelog",
+                    "url": "https://developers.openai.com/api/docs/changelog",
+                    "tier": null
+                  },
+                  {
+                    "name": "阿里云百炼模型定价",
+                    "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Mistral Docs Pricing",
+                    "url": "https://docs.mistral.ai/inference/pricing",
+                    "tier": 1
+                  }
+                ],
+                "note": "同一模型只选来源等级最高的一条序列，避免官方价与路由价重复计数；模型等权，未用高价模型金额加权。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.35,
+                "contribution": 17.3,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "public_price_coverage",
+                "label": "生产模型价格覆盖",
+                "score": 96.6,
+                "configured_weight": 0.25,
+                "raw_display": "28 / 29 个生产模型",
+                "formula": "score = 有真实价格的生产模型数 ÷ 已登记生产模型数 × 100",
+                "sample_size": 29,
+                "sources": [
+                  {
+                    "name": "DeepSeek API Docs",
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+                    "tier": 1
+                  },
+                  {
+                    "name": "OpenAI API Models",
+                    "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+                    "tier": 1
+                  },
+                  {
+                    "name": "阿里云百炼模型定价",
+                    "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Mistral Docs Pricing",
+                    "url": "https://docs.mistral.ai/inference/pricing",
+                    "tier": 1
+                  }
+                ],
+                "note": "衡量可获得性与透明度，是技术成熟度的代理，不等同于模型能力。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.25,
+                "contribution": 24.1,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "frontier_context_coverage",
+                "label": "百万Token上下文覆盖",
+                "score": 41.7,
+                "configured_weight": 0.2,
+                "raw_display": "10 / 24 个已知模型",
+                "formula": "score = 上下文窗口≥1000K的生产模型数 ÷ 上下文已披露模型数 × 100",
+                "sample_size": 24,
+                "sources": [
+                  {
+                    "name": "GPT-6 Astra",
+                    "url": "https://developers.openai.com/api/docs/models",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Claude Opus 5.5",
+                    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Grok 4.7",
+                    "url": "https://docs.x.ai/developers/models/grok-4.7",
+                    "tier": 1
+                  },
+                  {
+                    "name": "DeepSeek-V4-Pro",
+                    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+                    "tier": 1
+                  }
+                ],
+                "note": "",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.2,
+                "contribution": 8.3,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "multimodal_coverage",
+                "label": "多模态覆盖",
+                "score": 86.2,
+                "configured_weight": 0.2,
+                "raw_display": "25 / 29 个生产模型",
+                "formula": "score = 支持至少两种模态的生产模型数 ÷ 生产模型数 × 100",
+                "sample_size": 29,
+                "sources": [
+                  {
+                    "name": "GPT-6 Astra",
+                    "url": "https://developers.openai.com/api/docs/models",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Claude Opus 5.5",
+                    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Gemini 3.8 Flash",
+                    "url": "https://ai.google.dev/gemini-api/docs/latest-model",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Grok 4.7",
+                    "url": "https://docs.x.ai/developers/models/grok-4.7",
+                    "tier": 1
+                  }
+                ],
+                "note": "",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.2,
+                "contribution": 17.2,
+                "weight_amplification": 1.0
+              }
+            ],
+            "stability": {
+              "missing_component_count": 0,
+              "max_weight_amplification": 1.0,
+              "level": "normal",
+              "note": "全部子因子均参与计算，未发生缺失重归一。"
+            },
+            "effective_weight": 0.3,
+            "contribution": 20.1
+          },
+          "commercialization": {
+            "score": 59.6,
+            "weight": 0.35,
+            "available": true,
+            "available_component_weight": 0.8,
+            "components": [
+              {
+                "id": "arr_scale",
+                "label": "年化收入规模代理（分口径）",
+                "score": 54.0,
+                "configured_weight": 0.4,
+                "raw_display": "ARR $70.0B（1条）；运行率 $38.0B（2条）",
+                "formula": "score = 各口径分数的等权平均；ARR分=clip(ARR合计÷$100B×100)，运行率分=clip(年化运行率合计÷$100B×100)",
+                "sample_size": 3,
+                "sources": [
+                  {
+                    "name": "Axios — OpenAI annual recurring revenue nears $70B",
+                    "url": "https://www.axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+                    "tier": 2
+                  },
+                  {
+                    "name": "OpenAI financing announcement",
+                    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Anthropic Series G announcement",
+                    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+                    "tier": 1
+                  }
+                ],
+                "note": "ARR与短期年化运行率不直接相加；分别标准化后合成规模代理，不视为审计收入。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.5,
+                "contribution": 27.0,
+                "weight_amplification": 1.25
+              },
+              {
+                "id": "user_adoption",
+                "label": "终端用户采用",
+                "score": 90.0,
+                "configured_weight": 0.25,
+                "raw_display": "最高 900M 活跃用户",
+                "formula": "score = clip(最高已披露活跃用户数 ÷ 10亿 × 100, 0, 100)",
+                "sample_size": 3,
+                "sources": [
+                  {
+                    "name": "OpenAI — The next phase of enterprise AI",
+                    "url": "https://openai.com/index/next-phase-of-enterprise-ai/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "xAI Series E announcement",
+                    "url": "https://x.ai/news/series-e",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Alibaba Group — AI + Cloud progress",
+                    "url": "https://home.alibabagroup.com/en-US/document-1971445322303406080",
+                    "tier": 1
+                  }
+                ],
+                "note": "不同公司用户口径不直接相加，取单项最高披露避免重复用户。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.3125,
+                "contribution": 28.1,
+                "weight_amplification": 1.25
+              },
+              {
+                "id": "enterprise_adoption",
+                "label": "企业客户采用",
+                "score": null,
+                "configured_weight": 0.2,
+                "raw_display": "2家公司、合计 90,125 家；样本不足，暂不计分",
+                "formula": "score = clip(企业客户合计 ÷ 100万 × 100, 0, 100)",
+                "sample_size": 2,
+                "sources": [
+                  {
+                    "name": "Alibaba Group — Qwen enterprise adoption",
+                    "url": "https://www.alibabagroup.com/en-US/document-1725671468706037760",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Mistral Series D announcement",
+                    "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+                    "tier": 1
+                  }
+                ],
+                "note": "不同公司的“采用/支持/签约”定义可能不同；至少3家公司有效披露才纳入计分。",
+                "minimum_sample_size": 3,
+                "inclusion_status": "excluded_insufficient_sample",
+                "effective_weight": 0.0,
+                "contribution": null
+              },
+              {
+                "id": "commercial_disclosure_breadth",
+                "label": "商业披露覆盖",
+                "score": 23.8,
+                "configured_weight": 0.15,
+                "raw_display": "5 / 21 家模型与AI公司",
+                "formula": "score = 有ARR/用户/企业客户披露的公司数 ÷ 监测公司数 × 100",
+                "sample_size": 21,
+                "sources": [
+                  {
+                    "name": "Axios — OpenAI annual recurring revenue nears $70B",
+                    "url": "https://www.axios.com/2026/09/29/scoop-openais-annual-recurring-revenue-nears-70b",
+                    "tier": 2
+                  },
+                  {
+                    "name": "Anthropic Series G announcement",
+                    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+                    "tier": 1
+                  },
+                  {
+                    "name": "OpenAI — The next phase of enterprise AI",
+                    "url": "https://openai.com/index/next-phase-of-enterprise-ai/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "xAI Series E announcement",
+                    "url": "https://x.ai/news/series-e",
+                    "tier": 1
+                  }
+                ],
+                "note": "",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.1875,
+                "contribution": 4.5,
+                "weight_amplification": 1.25
+              }
+            ],
+            "stability": {
+              "missing_component_count": 1,
+              "max_weight_amplification": 1.25,
+              "level": "reduced",
+              "note": "1个子因子未计分；其余有效权重最高放大至原设定的1.25倍。"
+            },
+            "effective_weight": 0.35,
+            "contribution": 20.9
+          },
+          "capital_investment": {
+            "score": 97.8,
+            "weight": 0.35,
+            "available": true,
+            "available_component_weight": 1.0,
+            "components": [
+              {
+                "id": "csp_capex_growth",
+                "label": "CSP资本开支增速",
+                "score": 100.0,
+                "configured_weight": 0.5,
+                "raw_display": "同比中位数 +69.3%",
+                "formula": "score = clip(50 + 1.25 × CSP公司CAPEX同比中位数, 0, 100)；0%=50，+40%=100，−40%=0",
+                "sample_size": 4,
+                "sources": [
+                  {
+                    "name": "Microsoft 2025 Annual Report",
+                    "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Meta FY2024 Results",
+                    "url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Meta FY2025 Results",
+                    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Alphabet 2024 Annual Report",
+                    "url": "https://abc.xyz/assets/e1/57/8a65483e43feaa709f6cc5cc0737/annualreport2024-web.pdf",
+                    "tier": 1
+                  }
+                ],
+                "note": "采用公司整体CAPEX，可能包含非AI投入。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.5,
+                "contribution": 50.0,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "csp_capex_coverage",
+                "label": "四大CSP披露覆盖",
+                "score": 100.0,
+                "configured_weight": 0.2,
+                "raw_display": "4 / 4 家",
+                "formula": "score = 有有效CAPEX披露的四大CSP数 ÷ 4 × 100",
+                "sample_size": 4,
+                "sources": [
+                  {
+                    "name": "Microsoft 2025 Annual Report",
+                    "url": "https://www.microsoft.com/investor/reports/ar25/index.html",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Meta FY2025 Results",
+                    "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Meta FY2024 Results",
+                    "url": "https://investor.atmeta.com/investor-news/press-release-details/2025/Meta-Reports-Fourth-Quarter-and-Full-Year-2024-Results/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Alphabet 2025 Q4 Earnings Call",
+                    "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/default.aspx",
+                    "tier": 1
+                  }
+                ],
+                "note": "",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.2,
+                "contribution": 20.0,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "recent_funding",
+                "label": "近12个月模型公司融资",
+                "score": 100.0,
+                "configured_weight": 0.15,
+                "raw_display": "合计 $172.0B",
+                "formula": "score = clip(近12个月已披露融资额 ÷ $100B × 100, 0, 100)",
+                "sample_size": 3,
+                "sources": [
+                  {
+                    "name": "OpenAI financing announcement",
+                    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Anthropic Series G announcement",
+                    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+                    "tier": 1
+                  },
+                  {
+                    "name": "xAI Series E announcement",
+                    "url": "https://x.ai/news/series-e",
+                    "tier": 1
+                  }
+                ],
+                "note": "",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.15,
+                "contribution": 15.0,
+                "weight_amplification": 1.0
+              },
+              {
+                "id": "gpu_price_tightness",
+                "label": "GPU租赁价格趋势",
+                "score": 85.1,
+                "configured_weight": 0.15,
+                "raw_display": "变化中位数 +17.5%",
+                "formula": "score = clip(50 + 2 × 至少30天GPU价格变化中位数, 0, 100)",
+                "sample_size": 31,
+                "sources": [
+                  {
+                    "name": "RunPod GPU Pricing",
+                    "url": "https://www.runpod.io/pricing",
+                    "tier": 1
+                  },
+                  {
+                    "name": "Lambda Cloud On-Demand GPU Pricing",
+                    "url": "https://lambda.ai/instances",
+                    "tier": 1
+                  }
+                ],
+                "note": "高分表示租赁价格上涨/供需偏紧，不代表投资回报更高。",
+                "minimum_sample_size": null,
+                "inclusion_status": "included",
+                "effective_weight": 0.15,
+                "contribution": 12.8,
+                "weight_amplification": 1.0
+              }
+            ],
+            "stability": {
+              "missing_component_count": 0,
+              "max_weight_amplification": 1.0,
+              "level": "normal",
+              "note": "全部子因子均参与计算，未发生缺失重归一。"
+            },
+            "effective_weight": 0.35,
+            "contribution": 34.2
+          }
+        },
+        "confidence": "high",
+        "confidence_score": 92.8,
+        "confidence_dimensions": {
+          "component_coverage_pct": 93.3,
+          "strong_evidence_pct": 90.7,
+          "source_reliability_pct": 94.4,
+          "formula": "证据完整度（等权几何平均） = (可计算子因子覆盖 × T1/T2强证据占比 × 自动数据源成功率)^(1/3)",
+          "aggregation": "等权几何平均；任一维度偏低都会约束总分，避免高维度完全补偿低维度。该分数不是统计置信概率。"
+        },
+        "confidence_reasons": [
+          "企业客户口径仅覆盖2家公司，低于3家纳入阈值，已退出计分",
+          "价格动量/过热代理仅使用T3免费行情，尚非完整估值与资金拥挤度"
+        ],
+        "score_method": "transparent_proxy_v3",
+        "methodology": {
+          "positioning": "可复现的产业监测代理指数，不是经回测验证的收益预测模型，也不是投资评级。",
+          "industry_formula": "产业发展强度 = 技术成熟度×30% + 商业化兑现度×35% + 资本投入强度×35%；缺失整项时对可用权重归一化。",
+          "industry_calculation": "67.1×30%=20.1 + 59.6×35%=20.9 + 97.8×35%=34.2 = 75.2",
+          "risk_formula": "价格动量/过热代理 = 3个月动量×40% + 上涨广度×30% + 距52周高点×30%。",
+          "risk_calculation": "27.7×40%=11.1 + 10.5×30%=3.1 + 69.4×30%=20.8 = 35.0",
+          "normalisation": "所有异量纲原始值按预先公开的锚点线性映射到0–100并截尾；不使用当期样本的min-max，避免样本变化导致历史分数漂移。",
+          "missing_policy": "缺失值不填0、不默认50；在同一因子内仅对可用子因子重新归一权重，并披露权重放大倍数；企业客户等口径不一指标低于3家公司时退出计分。",
+          "threshold_calibration": "35/55/70/85为透明的研究型经验阈值，尚未经长历史回测或德尔菲专家法校准；因此同步披露50–60发展阈值、65–75过热阈值的敏感性结果。",
+          "capital_interpretation": "资本投入强度衡量投入规模与供需热度，不等于资本效率或产业健康度；高分可能同时意味着扩张和过度投资风险，需结合商业化与后续Capex-to-Revenue效率观察。",
+          "method_reference": {
+            "name": "OECD / EC-JRC — Handbook on Constructing Composite Indicators",
+            "url": "https://doi.org/10.1787/9789264043466-en"
+          }
+        },
+        "stage_decision": {
+          "evaluation_order": "数据充足性 → 周期调整触发 → 市场拥挤警戒 → 商业化兑现 → 基建扩张 → 技术验证",
+          "matched_stage": "commercialization",
+          "matched_rule": "产业发展强度≥55 且价格过热代理<70",
+          "checks": [
+            {
+              "stage_id": "insufficient_data",
+              "label": "数据不足",
+              "rule": "三项产业因子中少于2项可计算",
+              "matched": false
+            },
+            {
+              "stage_id": "cyclical_adjustment",
+              "label": "周期调整期",
+              "rule": "5项恶化信号中至少2项触发",
+              "matched": false
+            },
+            {
+              "stage_id": "valuation_crowding",
+              "label": "价格过热警戒",
+              "rule": "产业发展强度≥55 且价格过热代理≥70",
+              "matched": false
+            },
+            {
+              "stage_id": "commercialization",
+              "label": "商业化兑现期",
+              "rule": "产业发展强度≥55 且价格过热代理<70",
+              "matched": true
+            },
+            {
+              "stage_id": "infra_expansion",
+              "label": "基础设施扩张期",
+              "rule": "35≤产业发展强度<55",
+              "matched": false
+            },
+            {
+              "stage_id": "tech_validation",
+              "label": "技术验证期",
+              "rule": "产业发展强度<35",
+              "matched": false
+            }
+          ],
+          "deterioration_trigger_count": 0,
+          "deterioration_required": 2,
+          "deterioration_triggers": [
+            {
+              "id": "capex_deceleration",
+              "label": "CAPEX增速连续放缓",
+              "available": false,
+              "triggered": null,
+              "rule": "同一公司至少3期CAPEX，最近一期同比低于前一期同比"
+            },
+            {
+              "id": "gpu_price_decline",
+              "label": "GPU价格连续两期回落",
+              "available": true,
+              "triggered": false,
+              "rule": "同一GPU价格序列最近3个有效观察值连续下降"
+            },
+            {
+              "id": "arr_expectation_miss",
+              "label": "ARR低于一致预期",
+              "available": false,
+              "triggered": null,
+              "rule": "需要可授权的一致预期数据，当前未接入"
+            },
+            {
+              "id": "extreme_crowding",
+              "label": "市场价格过热代理≥85",
+              "available": true,
+              "triggered": false,
+              "rule": "risk_crowding_score ≥ 85"
+            },
+            {
+              "id": "market_correction",
+              "label": "观察池显著回撤",
+              "available": true,
+              "triggered": false,
+              "rule": "观察池3个月收益率中位数 ≤ −20%"
+            }
+          ],
+          "available_trigger_count": 3,
+          "total_trigger_count": 5,
+          "coverage_note": "当前可监测3/5项恶化信号；缺失信号可能造成漏报，因此调整期判定是保守估计。"
+        },
+        "robustness": {
+          "weight_scenarios": [
+            {
+              "name": "基准权重",
+              "score": 75.2,
+              "stage": "商业化兑现期"
+            },
+            {
+              "name": "一级因子等权",
+              "score": 74.8,
+              "stage": "商业化兑现期"
+            },
+            {
+              "name": "技术偏重",
+              "score": 74.1,
+              "stage": "商业化兑现期"
+            },
+            {
+              "name": "商业化偏重",
+              "score": 72.9,
+              "stage": "商业化兑现期"
+            },
+            {
+              "name": "资本轻权",
+              "score": 71.8,
+              "stage": "商业化兑现期"
+            }
+          ],
+          "weighted_geometric": {
+            "score": 73.4,
+            "stage": "商业化兑现期"
+          },
+          "weight_stage_stable": true,
+          "threshold_grid": [
+            {
+              "development_threshold": 50,
+              "overheating_threshold": 65,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 50,
+              "overheating_threshold": 70,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 50,
+              "overheating_threshold": 75,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 55,
+              "overheating_threshold": 65,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 55,
+              "overheating_threshold": 70,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 55,
+              "overheating_threshold": 75,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 60,
+              "overheating_threshold": 65,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 60,
+              "overheating_threshold": 70,
+              "stage": "商业化兑现期"
+            },
+            {
+              "development_threshold": 60,
+              "overheating_threshold": 75,
+              "stage": "商业化兑现期"
+            }
+          ],
+          "threshold_stage_stable": true,
+          "interpretation": "若不同权重、非线性聚合或合理阈值区间产生不同阶段，当前判定应视为边界状态。"
+        },
+        "limitations": "已补充多公司商业化、企业采用与两期CAPEX数据，但统一模型能力基准、可比Token真实用量、机构级Forward估值与ETF申赎仍未接入。指数用于产业阶段监测与研究复核，不直接生成仓位。",
+        "insufficient_data": false,
+        "sample_based": false,
+        "missing_based": false,
+        "missing_factor_count": 0,
+        "missing_component_count": 1,
+        "data_coverage": {
+          "pricing_records": 29,
+          "pricing_real": 29,
+          "business_records": 18,
+          "business_real": 18,
+          "gpu_real": 31,
+          "capex_real": 8,
+          "capex_growth_companies": 4,
+          "sources_ok": 17,
+          "sources_total": 18
+        },
+        "stages_reference": [
+          {
+            "id": "tech_validation",
+            "label_zh": "技术验证期",
+            "label_en": "Technology Validation",
+            "trigger_rule": "industry_score < 35",
+            "description": "产业发展代理低于35，表明价格可获得性、技术覆盖、商业披露或资本投入尚未形成足够广泛的可观测证据。"
+          },
+          {
+            "id": "infra_expansion",
+            "label_zh": "基础设施扩张期",
+            "label_en": "Infrastructure Expansion",
+            "trigger_rule": "35 ≤ industry_score < 55",
+            "description": "产业发展代理位于35至55之间，代表基础设施和技术信号已增强，但商业化证据尚不足以进入更高区间。"
+          },
+          {
+            "id": "commercialization",
+            "label_zh": "商业化兑现期",
+            "label_en": "Commercialization",
+            "trigger_rule": "industry_score ≥ 55 且 price_overheating_proxy < 70",
+            "description": "产业发展代理不低于55且价格动量/过热代理低于70。它表示技术、商业化和资本投入的综合证据较强，不等同于全行业已盈利。"
+          },
+          {
+            "id": "valuation_crowding",
+            "label_zh": "价格过热警戒",
+            "label_en": "Price Overheating Alert",
+            "trigger_rule": "industry_score ≥ 55 且 price_overheating_proxy ≥ 70",
+            "description": "仅基于价格动量、上涨广度和距52周高点；当前未纳入Forward P/E、ETF净申购或融资拥挤，因此不能直接判断估值泡沫或完整市场拥挤度。"
+          },
+          {
+            "id": "cyclical_adjustment",
+            "label_zh": "周期调整期",
+            "label_en": "Cyclical Adjustment",
+            "trigger_rule": "优先判定；5项恶化信号中至少2项触发",
+            "description": "由至少两项可验证的边际恶化信号触发，不是产业发展强度的自然终点；缺失信号不按未触发处理。"
+          }
+        ]
       }
     ],
     "capex": [
       {
-        "date": "2026-11-12",
-        "metric_id": "capex_total::alphabet::fy2025",
-        "value": 91.0,
-        "company_id": "google",
-        "period": "FY2025"
-      },
-      {
-        "date": "2026-11-12",
-        "metric_id": "capex_total::alphabet::fy2024",
-        "value": 52.5,
-        "company_id": "google",
-        "period": "FY2024"
-      },
-      {
-        "date": "2026-11-12",
-        "metric_id": "capex_total::amazon::fy2025",
-        "value": 128.32,
-        "company_id": "amazon",
-        "period": "FY2025"
-      },
-      {
-        "date": "2026-11-12",
-        "metric_id": "capex_total::amazon::fy2024",
-        "value": 77.658,
-        "company_id": "amazon",
-        "period": "FY2024"
-      },
-      {
-        "date": "2026-11-13",
-        "metric_id": "capex_total::microsoft::fy2025",
-        "value": 64.551,
-        "company_id": "microsoft",
-        "period": "FY2025"
-      },
-      {
-        "date": "2026-11-13",
-        "metric_id": "capex_total::microsoft::fy2024",
-        "value": 44.477,
-        "company_id": "microsoft",
-        "period": "FY2024"
-      },
-      {
-        "date": "2026-11-13",
-        "metric_id": "capex_total::meta::fy2025",
-        "value": 72.22,
-        "company_id": "meta",
-        "period": "FY2025"
-      },
-      {
-        "date": "2026-11-13",
-        "metric_id": "capex_total::meta::fy2024",
-        "value": 39.225,
-        "company_id": "meta",
-        "period": "FY2024"
-      },
-      {
         "date": "2026-11-13",
         "metric_id": "capex_total::alphabet::fy2025",
         "value": 91.0,
@@ -141857,6 +143126,62 @@
       },
       {
         "date": "2026-12-22",
+        "metric_id": "capex_total::amazon::fy2024",
+        "value": 77.658,
+        "company_id": "amazon",
+        "period": "FY2024"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::microsoft::fy2025",
+        "value": 64.551,
+        "company_id": "microsoft",
+        "period": "FY2025"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::microsoft::fy2024",
+        "value": 44.477,
+        "company_id": "microsoft",
+        "period": "FY2024"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::meta::fy2025",
+        "value": 72.22,
+        "company_id": "meta",
+        "period": "FY2025"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::meta::fy2024",
+        "value": 39.225,
+        "company_id": "meta",
+        "period": "FY2024"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::alphabet::fy2025",
+        "value": 91.0,
+        "company_id": "google",
+        "period": "FY2025"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::alphabet::fy2024",
+        "value": 52.5,
+        "company_id": "google",
+        "period": "FY2024"
+      },
+      {
+        "date": "2026-12-23",
+        "metric_id": "capex_total::amazon::fy2025",
+        "value": 128.32,
+        "company_id": "amazon",
+        "period": "FY2025"
+      },
+      {
+        "date": "2026-12-23",
         "metric_id": "capex_total::amazon::fy2024",
         "value": 77.658,
         "company_id": "amazon",
@@ -143143,6 +144468,22 @@
           "build_dashboard": "ok",
           "build_site": "ok"
         }
+      },
+      {
+        "generated_at": "2026-12-23T14:50:17+08:00",
+        "elapsed_seconds": 38.7,
+        "status": "partial",
+        "phases": {
+          "collect_token_pricing": "partial",
+          "collect_model_market_pricing": "ok",
+          "collect_gpu_pricing": "ok",
+          "collect_sec_fundamentals": "partial",
+          "collect_market_data": "ok",
+          "collect_news": "ok",
+          "collect_business_metrics": "ok",
+          "build_dashboard": "ok",
+          "build_site": "ok"
+        }
       }
     ]
   },
@@ -143153,9 +144494,9 @@
       "url": "https://platform.openai.com/docs/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
-      "text_chars": 647708,
+      "text_chars": 647891,
       "error": null
     },
     {
@@ -143164,9 +144505,9 @@
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
-      "text_chars": 948491,
+      "text_chars": 951005,
       "error": null
     },
     {
@@ -143175,9 +144516,9 @@
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
-      "text_chars": 196097,
+      "text_chars": 196090,
       "error": null
     },
     {
@@ -143186,7 +144527,7 @@
       "url": "https://x.ai/pricing",
       "kind": "official_pricing",
       "status": "stale_fallback",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": null,
       "text_chars": 344946,
       "error": "https://x.ai/pricing: HTTPError: HTTP Error 308: Permanent Redirect"
@@ -143197,9 +144538,9 @@
       "url": "https://docs.mistral.ai/inference/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
-      "text_chars": 521758,
+      "text_chars": 522274,
       "error": null
     },
     {
@@ -143208,7 +144549,7 @@
       "url": "https://docs.cohere.com/v2/docs/command-r-plus",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
       "text_chars": 206478,
       "error": null
@@ -143219,7 +144560,7 @@
       "url": "https://aws.amazon.com/bedrock/pricing/",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:02+08:00",
+      "checked_at": "2026-12-23T14:49:39+08:00",
       "changed": true,
       "text_chars": 839474,
       "error": null
@@ -143230,7 +144571,7 @@
       "url": "https://api-docs.deepseek.com/quick_start/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:03+08:00",
+      "checked_at": "2026-12-23T14:49:40+08:00",
       "changed": false,
       "text_chars": 29528,
       "error": null
@@ -143241,9 +144582,9 @@
       "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:05+08:00",
+      "checked_at": "2026-12-23T14:49:42+08:00",
       "changed": true,
-      "text_chars": 1570382,
+      "text_chars": 1575434,
       "error": null
     },
     {
@@ -143252,9 +144593,9 @@
       "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:06+08:00",
+      "checked_at": "2026-12-23T14:50:10+08:00",
       "changed": true,
-      "text_chars": 1052266,
+      "text_chars": 1954621,
       "error": null
     },
     {
@@ -143263,7 +144604,7 @@
       "url": "https://cloud.baidu.com/product/wenxinworkshop.html",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:12+08:00",
+      "checked_at": "2026-12-23T14:49:46+08:00",
       "changed": true,
       "text_chars": 139431,
       "error": null
@@ -143274,9 +144615,9 @@
       "url": "https://cloud.tencent.com/product/hunyuan",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:05+08:00",
+      "checked_at": "2026-12-23T14:49:42+08:00",
       "changed": true,
-      "text_chars": 333721,
+      "text_chars": 334750,
       "error": null
     },
     {
@@ -143285,7 +144626,7 @@
       "url": "https://bigmodel.cn/pricing",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:03+08:00",
+      "checked_at": "2026-12-23T14:49:40+08:00",
       "changed": true,
       "text_chars": 5749,
       "error": null
@@ -143296,20 +144637,9 @@
       "url": "https://platform.kimi.com/docs/pricing/chat",
       "kind": "official_pricing",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:07+08:00",
+      "checked_at": "2026-12-23T14:49:42+08:00",
       "changed": true,
-      "text_chars": 208509,
-      "error": null
-    },
-    {
-      "source_id": "vast_ai",
-      "name": "Vast.ai GPU Pricing",
-      "url": "https://vast.ai/",
-      "kind": "gpu_rental",
-      "status": "ok",
-      "checked_at": "2026-12-22T15:15:13+08:00",
-      "changed": null,
-      "text_chars": 103330,
+      "text_chars": 209859,
       "error": null
     },
     {
@@ -143318,9 +144648,20 @@
       "url": "https://www.runpod.io/pricing",
       "kind": "gpu_rental",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:13+08:00",
+      "checked_at": "2026-12-23T14:50:10+08:00",
       "changed": null,
       "text_chars": 335183,
+      "error": null
+    },
+    {
+      "source_id": "vast_ai",
+      "name": "Vast.ai GPU Pricing",
+      "url": "https://vast.ai/",
+      "kind": "gpu_rental",
+      "status": "ok",
+      "checked_at": "2026-12-23T14:50:10+08:00",
+      "changed": null,
+      "text_chars": 103330,
       "error": null
     },
     {
@@ -143329,7 +144670,7 @@
       "url": "https://lambda.ai/instances",
       "kind": "gpu_rental",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:13+08:00",
+      "checked_at": "2026-12-23T14:50:10+08:00",
       "changed": null,
       "text_chars": 103792,
       "error": null
@@ -143340,13 +144681,123 @@
       "url": "https://help.aliyun.com/en/cs/product-overview/product-billing-rules",
       "kind": "gpu_rental_cloud",
       "status": "ok",
-      "checked_at": "2026-12-22T15:15:15+08:00",
+      "checked_at": "2026-12-23T14:50:12+08:00",
       "changed": null,
       "text_chars": 124862,
       "error": null
     }
   ],
   "news": [
+    {
+      "title": "Oracle Says AI Buildout Fully Funded, Repayment Hinges on OpenAI - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXI4NEo0bUJKWm16Z1RhUWx3Sjc5Q3BPS1lReUZEYThFUVMzS1pCaWNhOTRBUXJ5cjhyTWM5a24ydkFWSXVEUW9KX1I4eXFQd0tMeUdPODdhUHItVHhIci1NM2FnaGlubE9EM2RPdGV0UUI1NkpnX0N4REtjLVh2TzdleHYza0RRSWVaMFQ4MEh6UVpy?oc=5",
+      "publisher": "AI Weekly",
+      "published_at": "2026-12-23T13:00:16+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
+      "publisher": "Barron's",
+      "published_at": "2026-12-23T02:21:00+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "Anthropic Revenue Share Hits 45.6% in 2026: The Math - Memeburn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TNlBBamhOUFF4TEdMX3NJUl83UW1CR3k1NjdyZG82QmdMS3R0aDdEdVJFam9nTk83ak55emVsaDB1VjVhNTJBZDY0ZnJ6YWtCMHhMMlBlQ1pMdHF3Vnc?oc=5",
+      "publisher": "Memeburn",
+      "published_at": "2026-12-23T01:33:34+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "大模型API定价2/10美元怎么算：Argon上线后的成本核算与迁移验证 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NFZIR2NZS2tCS3dDMTVLaHlGVnZYUkE5ZE0xbVNWSzBUc0JrdzFxd2tJUWd5cG9mN1NtMllYZ2Rwd3BfVERnLXItYVdLd1ZUaUFGdzhXaXB0dmtBOXVV?oc=5",
+      "publisher": "CSDN",
+      "published_at": "2026-12-22T22:22:23+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "大模型推理基础设施：从近29亿融资看推理成本优化与API选型 - CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaV09EUHNqdGtxTVBhMmtuV3JGdmNZLWJ6eW5KYl9WM1hENG5wem1LNDJXSC1GSVBzTC1MOXVVRV9UVjJpeDB3QVpTM2JQeUZTRG03Vy13MXQ1U0FkU0dn?oc=5",
+      "publisher": "CSDN",
+      "published_at": "2026-12-22T18:32:59+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "Anthropic’s IPO and $2 Trillion Valuation Prove the Customer Doesn’t Matter Anymore - Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTVZIRTBVTDRRNlQwLURiTFNtT1lVYnRrbWVvNWVQYmYwNV9lTHAyNVdBQ3BIWng5bjFsTE5MaW51cjdrT1RiRUZUc3h4RFlRVGgxVDJ0YXc0SDN4anhZWDRVODdza3c2WmhjVFFjMzBtQnp1Y2pVclY2MzFPbW5ocEd0Q3pISVBUdjcyZHoxNmpWU3hoTVpRMkFiZ0E5bmtIVVdyN0t4N3l0b0d4bGVGLWctQXo?oc=5",
+      "publisher": "Inc.com",
+      "published_at": "2026-12-22T17:47:59+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNk5KcG1xT2tnc3pOZzRGclRyMm5fb0pKRHZfUm9fc0FidVBCVGlVdHFEb1d5NGNJdndKYUd0amIySmc5YTl0dFdzOUQ1X0xxZjNSemhGWUtndmVfNTBrQV9HZEtra2JCbXNTYV9CTGVtTWw2blB6MXpkM1QtaFR6bjE3SC13Q1R1U1lmUEFLTWluY0dwb2hHYjdKOTk4bmQtUk1fVG1JTDJCY0NhTkJaTDNSMXRZbmZTVXQ0?oc=5",
+      "publisher": "Morningstar",
+      "published_at": "2026-12-22T15:00:00+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "大模型全球化部署新模式：海外云平台收入分成体系构建实践 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsWDR0aFZ3WEVZSUJiTTM1ZXJ3V2Z4RHFZOVVGMnJtb2lYNzJLZFRwQkpOVXJpYmpQNGxMT2RRVFRaMWFLTGlYQ3g4UGp4OE5SamU5Ujg2X09SV0E?oc=5",
+      "publisher": "Baidu AI Cloud",
+      "published_at": "2026-12-22T12:43:31+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "AI大模型商业化落地观察：用户规模、付费分层与市场分化 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuMVZwUkFPcFNxM1hFMS1zSmNlWmdiZkswR2NBNjhGel94M2ZRbTZZT1ViVUtWT0ctUTRBVzMzc1hwak4tWEV0MVRjQ1ltRWNQelBxamtVQlVlOUk?oc=5",
+      "publisher": "Baidu AI Cloud",
+      "published_at": "2026-12-22T12:26:45+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "开源大模型商业化突围：从技术迭代到收入增长的实践路径 - Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13UG9yaHlsMWlTbWpfSEhZY1BsSTNkNDU0YlR3ZkFrVUIxLUhSVi11MkNGVlhpV0x6WWVGYWVUVmhwenhybmtxTnpzbnFGM2phS1FPWFJ4WnIxbkU?oc=5",
+      "publisher": "Baidu AI Cloud",
+      "published_at": "2026-12-22T08:04:04+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
     {
       "title": "OpenAI向部分客户开放未发布的AI模型 考虑引入收入分成机制 - 东方财富",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ndjhienk4YzN4U0hjVTZCcnoyLTZzeGJhejk1ZVdSZlJxSzNSejZjeEloUXhVVGtFZFZ1SU55Y1g5bzl3SGVvWko0eFpxaGxVX3phb3V0VmpFdXNja29HWA?oc=5",
@@ -143363,6 +144814,61 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BQVM2QWpWV0tMbVdXallNWkpscWZXTVBLNXluVG1HbTNSdnNBRGs3SDFBN3dqYV9zRmR1NWd6OEl5X3NlYzZMVFNLWlk5M0dIblpjVDdqem9Nd0JReE5QTzBsRQ?oc=5",
       "publisher": "http://www.jingjiribao.cn/",
       "published_at": "2026-12-22T06:30:34+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU05nOEp4b21ZZWhROXhCcXBYa3RqNGRjLUJMM2F4ejZRZmI4azFSX1JBdzRvb19NLWVTR0ZzdXpiWnA1MnVxZ1FhZlRib1ZrZWJJVFM3bDlXTTR4NWpXZmZGTzY1TjFSbU51NFA1SkpibXhPeUpLalhrOFhDQ25JM2tHcEtrSllRVHpacg?oc=5",
+      "publisher": "Nasdaq",
+      "published_at": "2026-12-22T05:25:00+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1JwMktkaG1Nc3NQdVMzQmVrallfRTRkSnJta0RoSHc4ZTdwSlF1Ui1MMWdFT01YZnc2Z1JnTUlqUVlMRzNfZ2hKX2Q5dmtkZlNISXZXZGdJSnRSQ0Y4cE0zWFdNWTh3Um5NckxySGFoY3BkWVlWT0pZSVVzUHlfT195b1NqYWt0NXUtV0xncnRjWGFIMU05OS1vZlVvcE5BbWF3?oc=5",
+      "publisher": "The Motley Fool",
+      "published_at": "2026-12-22T05:05:01+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "AI“鬼故事”：大多收入来自循环融资 芯片、大模型和云厂商无一例外！ - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoc21ycHppbHFCYnBJSTN2VVByM2dJUVV5eHFaRFBZLUtEQjg4NmMzV2Nmd3hiV0o0Y2VwblRDdUYyUzFWM2d4dTlBVDlPSGV6ZUplQnowUkg3TlJaRXBhRQ?oc=5",
+      "publisher": "东方财富",
+      "published_at": "2026-12-22T00:47:21+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "OpenAI’s Lenders Are Asking Tough Questions as Its Financial Situation Deteriorates - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSThRVExITWNpNnlTdTdleFFHMEtVRnl5ZWRBdjFmcE5veDBBdVlPWXBfeVRzR1hocDBtYk9LVURWVXNkbWpDa05DTUJKRlAxaFhVdG81YlBiWkM3d1dOakRZRmo4V2lqa1I1T01iRDI1bE85bm9SZTdpX0RDWXBndGNhYkdNMzdfelRDRFdsWU9OcTZPYk5wdw?oc=5",
+      "publisher": "Futurism",
+      "published_at": "2026-12-21T23:46:31+08:00",
+      "status": "pending_review",
+      "tags": [
+        "news",
+        "rss"
+      ]
+    },
+    {
+      "title": "OpenAI向部分客户开放未发布的AI模型 考虑引入收入分成机制 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JazBUdWsyRHI1TGNyTFBWdnJRWXZfT3R0bXE1VXRYVUsyVHBWd0t5Vm94TVA2cEtEYTRNR3Q4aF8yYUhIbUFXby1ZcDZuVXlHekZ6SkFwSDQ3WGtodDNnbEdPUFY0U0U?oc=5",
+      "publisher": "东方财富",
+      "published_at": "2026-12-21T23:03:12+08:00",
       "status": "pending_review",
       "tags": [
         "news",
@@ -143401,176 +144907,11 @@
         "news",
         "rss"
       ]
-    },
-    {
-      "title": "A $1.25 trillion valuation, but tougher loans: Why OpenAI faces lender scrutiny - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTVidzZSV2FvOXRyenA3b2dsa1QwWTd2eFNVXzNoNW02dE5pT2x3ci1xaXhhLUxLY3lLNlotekpsanJvVW5xa0pMTE1rQWFuU3hBUkxiS3JIQzN3cng3Z1lKc3FhWUZYNFNWd1dNZ0RXYS1TNTRJc2NYRGliODYzMWJJVmllUTZVSFlhOE1WbnFxMGtmLXpLN2MxdUIydjM0SmZ2R3VIMlVzR09yeFo4YUJaTmxqd0ttdU9LcTZ30gHDAUFVX3lxTFB2Ujh4RE1yUWtxRGpGWm5OZ01OZlFWWDVmUHRGMWlvNXpScGU1OUpMMnZJRXA2dVh4RFZwLWxncDFXUFozV3g3ZzVoUlBiNzhyWkRfTmRENkM1WnVvT3RUb3VwYmpwUTRzTm5JU2hEdzJDbGlyYjNoQUVDODhfRDJMbXJ5YUdJYklEQS1oVWVueHZxZE1aNkdaQ3NTTC1NRXFlM0pyZ3JUVHRCZGRRYS0yUllFbjA5M0Q0UkdEeUMyeFBVOA?oc=5",
-      "publisher": "Firstpost",
-      "published_at": "2026-12-21T13:00:06+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "OpenAI faces harsher demands from lenders, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "publisher": "Reuters",
-      "published_at": "2026-12-21T12:51:02+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "全球大模型商业化加速：云服务生态如何重构收入增长路径 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbkhuX1RlQ3pUYkF6TVNxX2ZycDkwZ1gyWEFJWXFvZExJajdwWjdqZF9ZdXNselpqY3NfdXhqUDF1ekRtajdyNWpEWlIzeGlGVjV0Y3VTS0NrZDA?oc=5",
-      "publisher": "Baidu AI Cloud",
-      "published_at": "2026-12-21T11:50:54+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "Anthropic Places More Curbs on Using Models for AI Research - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOay1Sc09ndjRGZ211VW9iczV4WXgyamFISjVaYzNFRTJrNUJXN1NacExwSzBiNFM1Z0oxYW1KVHdXdW5ob1hDUXlrbzQ5MFNuRDhjZmhLcmRrMXJmSVNOOXdYajliX0ZubmxZOC1HajFOSlo0T0V2UlczR1BzWHpjdVdnX1o1c2Y1SXRwMzFYNGd0MWVMYVpEOG91b0M3OHVZd2FjcWZ4NnRzMFJrSDNTbUR1Tk5sbk4w?oc=5",
-      "publisher": "PYMNTS.com",
-      "published_at": "2026-12-21T08:37:29+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
-      "publisher": "Fortune",
-      "published_at": "2026-12-21T06:06:00+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "AI大模型海外上架策略解析：技术实现与商业化路径 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aX0txZnlSaEx2cVhsWTJqOERVSDJ0ektLUnV4Q2FrRHBqZmY2RV9CbE9LUVZmLThtbkFVdW4xWFU1RkRBd3BjWUQxdWZ1bVJEMG9uRUZuRmxiVFE?oc=5",
-      "publisher": "Baidu AI Cloud",
-      "published_at": "2026-12-20T16:02:26+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "视频大模型，一年跑进决赛圈 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zNDB0S1ViZHZSOHA2eGRVb2d6SGczRWVWbk04ZEQ3NF9pT0E5ZlNBX3BfQ0VqenpiVjRHUkhMNDNfZ25BSHR4MjF4ZUt1a1RwdVdBZmZMcnN1V1I1MmFHWg?oc=5",
-      "publisher": "ThePaper.cn",
-      "published_at": "2026-12-20T09:11:59+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "大模型API价格战真相：六家主流服务商选型与成本测算指南 - CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hTVJDcU9xVEpuV0tYakJpUWNITFRsOGc4M3hWVFprQlB2dVRBU3FxclRoX1Mta2JveUF2MXlKa2RZamVhN1FWWE0yY2JncFBVWkhRZEhKblBKQ09CaUhR?oc=5",
-      "publisher": "CSDN",
-      "published_at": "2026-12-20T07:13:49+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter - Futurism",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
-      "publisher": "Futurism",
-      "published_at": "2026-12-20T03:50:00+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "大模型生态扩张：收入渠道创新如何驱动技术商业化落地 - Baidu AI Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2d0JQOXJOYjYzQzd4dHdwZzU1LWtkeFRTZ0Z3OG5CMGM1Ykh0ZWh4X1M1RjNsbkw0bUpvNjRsMF9BaVJILW1FRDVZS0xzNmJMd01pNmZqYXZ4RlE?oc=5",
-      "publisher": "Baidu AI Cloud",
-      "published_at": "2026-12-20T01:54:43+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnNkNUhOWkd4WjhiUG5XY0xOMlBjSTJ6eHNZSHNiUzdfS2Y4eGlCa1FUNlVtV21EaFFYWEdjcjM0QkpMRnNIOWowQ3M5YXJaWkFmd1FmR1RuTkJEUU1CVzBmeUcxQy10a19OVEJuNC1nQ2dVam9VMzFwZlQ2TzJ2cVFOb0lCQXRIZkJTOGJMaHYzSEtwa3ZUSmRGUlYzN2NzYjdBYjFKTFhWQXN2ajFmVVRGbnk2elNYWXdieU9iUU00M0k?oc=5",
-      "publisher": "TIKR.com",
-      "published_at": "2026-12-20T01:04:29+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnFkd09jQ1FsWVdkWWhrZUl4X1l2Z21xWWZDV3lqVVdkQmJEeVY4RFhDeDFka2J1eldyYXBUX185SVFydFg0RkZjZF9yNXVDUm1KeHBSWTFUYkQyNXBSTjlIdVB5NEtkZ2s2eVpoMDJKQkI4bzlnTm5Ob3B4d3U3UG1nMlVqc1ByWUpGMWF6NkNqU2pkTFFjTnlYMHlpX3hnUXNDbzJfVXdRbWNBWVFJVXhPWEh6ZGlxQ1h1eA?oc=5",
-      "publisher": "TIKR.com",
-      "published_at": "2026-12-19T09:26:39+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYkhMTC1zSjNVYkMySEpLTmlmYm83a2E4YzZvem1DMjI3MFIzTUhwSDNJX1VLbzh3eTZXem52T1BVVmYzOVpNdG9LNXpBcTRsWGlhbUQ0LXBqUUptYVdpQzVHWGxKc3YtOThrbjZuU2xCa0t0c0Z6OTJ4bVV6Umg0S0J1a0JrOXVTbTNNYkZ1cmhfTl9EMWt4anc3THNaZVM1dHBIUS1vanNyTWFjTmVFZFBTaV91bkozVG1kZDgtX2wwUldkUHFXV2VZWC1VZUxOMERGSFUyREhOSDBWMENOUVNrMUZVbmpNOHhUYkZjZnAyeDg?oc=5",
-      "publisher": "TIKR.com",
-      "published_at": "2026-12-19T07:26:15+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5",
-      "publisher": "MarketWatch",
-      "published_at": "2026-12-19T07:12:00+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
-    },
-    {
-      "title": "Anthropic is pulling further ahead in LLM revenue - GSMArena.com news - GSMArena.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWN1Mk9RamZTbVFWRk9GS0NxVFRoWGg2ZktMeDdBQm5KRDJBVkFCa0FUZ2VWV0YtdVhVRV9aQ29ib1hGUGNuNGZ5RzRGRVdEYUZzbkZtQkdoRTgwWHZwbHBDeFNocnNzeG9Pcy1BOWp1cVFfQ3FiR0c3dWpfc3Q4V1d5TTVaVjRHVV9qWDNmQ2hOajjSAY8BQVVfeXFMTzZXbUl6N2RUX3VaSC1KOWxqX2ZyaU4yOHBRWm9YOFRNTkVvUDVSNmpuTFIySHl2bktyVjdjdGJCc25VUFlTbTQ0bkp5ejg1N1dpclVsaWQtVFROQzNDSFFWUkhzZUpERGlNTGExZ1Y0RDE1cUR4RFJRZEFZN2ZOd2VhaEhYYjdVb0o1S1RfYkE?oc=5",
-      "publisher": "GSMArena.com",
-      "published_at": "2026-12-19T05:21:02+08:00",
-      "status": "pending_review",
-      "tags": [
-        "news",
-        "rss"
-      ]
     }
   ],
   "health": {
     "status": "degraded",
-    "generated_at": "2026-12-22T15:15:18+08:00",
+    "generated_at": "2026-12-23T14:50:16+08:00",
     "sources_ok": 17,
     "sources_total": 18,
     "sources_failed": 1,
